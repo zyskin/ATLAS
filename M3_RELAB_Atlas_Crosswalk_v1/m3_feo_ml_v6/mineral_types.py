@@ -124,7 +124,7 @@ def legacy_rules(d):
 
 # ordered decision list; (name, lower bound, upper bound) of thresholds
 RULE_PARAMS = [
-    ("op_max_refl", 0.03, 0.20), ("op_min_rms", 0.05, 0.40),
+    ("op_max_refl", 0.03, 0.20), ("op_min_rms", 0.05, 0.40), ("op_min_centre", 1.10, 1.30),
     ("pl_min_centre", 1.05, 1.28), ("pl_min_refl", 0.15, 0.70),
     ("ol_min_centre", 0.98, 1.15), ("ol_min_width", 0.25, 0.70), ("ol_max_bar", 0.10, 1.00),
     ("px_min_d1", 0.05, 0.50), ("px_min_bar", 0.20, 1.50),
@@ -133,7 +133,7 @@ RULE_PARAMS = [
 ]
 
 RULE_TEXT = [
-    "opaque       : mean_refl <= op_max_refl and lin_rms_rel >= op_min_rms",
+    "opaque       : mean_refl <= op_max_refl and lin_rms_rel >= op_min_rms and b1_centre >= op_min_centre",
     "plagioclase  : b1_centre >= pl_min_centre and mean_refl >= pl_min_refl",
     "olivine      : b1_centre >= ol_min_centre and b1_width >= ol_min_width and BAR <= ol_max_bar",
     "pyroxene     : b1_depth >= px_min_d1 and BAR >= px_min_bar",
@@ -152,7 +152,7 @@ def apply_rules(d, p):
     done = np.zeros(len(d), bool)
     soil = RMS <= P["so_max_rms"]
     rules = [
-        ("opaque", (M <= P["op_max_refl"]) & (RMS >= P["op_min_rms"])),
+        ("opaque", (M <= P["op_max_refl"]) & (RMS >= P["op_min_rms"]) & (C1 >= P["op_min_centre"])),
         ("plagioclase", (C1 >= P["pl_min_centre"]) & (M >= P["pl_min_refl"])),
         ("olivine", (C1 >= P["ol_min_centre"]) & (W1 >= P["ol_min_width"]) & (BAR <= P["ol_max_bar"])),
         ("pyroxene", (D1 >= P["px_min_d1"]) & (BAR >= P["px_min_bar"])),
@@ -178,15 +178,16 @@ def fit_rules(d, y, w, seed):
 def classifiers(seed):
     S = SHAPE_FEATURES
     return {
-        "decision_tree_d4": (DecisionTreeClassifier(max_depth=4, class_weight="balanced", random_state=seed), S),
+        "decision_tree_d4": (DecisionTreeClassifier(max_depth=4, min_samples_leaf=3, random_state=seed), S),
+        "decision_tree_d6": (DecisionTreeClassifier(max_depth=6, min_samples_leaf=3, random_state=seed), S),
         "nearest_centroid": (make_pipeline(StandardScaler(), NearestCentroid()), S),
         "lda": (make_pipeline(StandardScaler(), LinearDiscriminantAnalysis()), S),
         "logistic": (make_pipeline(StandardScaler(), LogisticRegression(C=1.0, class_weight="balanced",
                                                                         max_iter=5000)), S),
         "svc_rbf_shape": (make_pipeline(StandardScaler(), SVC(C=10, class_weight="balanced")), S),
-        "random_forest_shape": (RandomForestClassifier(500, class_weight="balanced_subsample", min_samples_leaf=2,
+        "random_forest_shape": (RandomForestClassifier(500, min_samples_leaf=2,
                                                        random_state=seed, n_jobs=4), S),
-        "random_forest_raw": (RandomForestClassifier(500, class_weight="balanced_subsample", min_samples_leaf=2,
+        "random_forest_raw": (RandomForestClassifier(500, min_samples_leaf=2,
                                                      random_state=seed, n_jobs=4), BAND_COLUMNS),
     }
 
@@ -255,6 +256,8 @@ def main(repeats=(0, 1, 2)):
                     warnings.simplefilter("ignore")
                     m = fit_clf(est, dtr[cols].to_numpy(), y[tr], wtr)
                 P[name][te] = m.predict(dte[cols].to_numpy())
+                if name == "random_forest_shape":
+                    proba = m.predict_proba(dte[cols].to_numpy()); rf_classes = m.classes_
                 if name == "decision_tree_d4" and rep == 0 and k == 0:
                     tree_texts.append(export_text(m, feature_names=list(cols), decimals=3))
             # FeO by type on test rows with FeO truth
@@ -271,6 +274,15 @@ def main(repeats=(0, 1, 2)):
                                                       "true_type": y[te][has], "pred_type": types,
                                                       "method": f"{meth}+{kind}", "repeat": rep,
                                                       "prediction": f}))
+                lit = np.array([LITERATURE_FEO[c][0] for c in rf_classes])
+                med = dtr.dropna(subset=["feo_clean"]).groupby("feo_type")["feo_clean"].median()
+                emp = np.array([med.get(c, LITERATURE_FEO[c][0]) for c in rf_classes])
+                for kind, vals in (("soft_literature", lit), ("soft_empirical", emp)):
+                    feo_rows.append(pd.DataFrame({"measurement_id": dte.index[has], GROUP: g[te][has],
+                                                  "feo_clean": dte["feo_clean"].to_numpy()[has],
+                                                  "true_type": y[te][has], "pred_type": P["random_forest_shape"][te][has],
+                                                  "method": f"random_forest_shape+{kind}", "repeat": rep,
+                                                  "prediction": proba[has] @ vals}))
                 # oracle: true type with literature / empirical value (upper bound for type approach)
                 for kind in ("type_literature", "type_empirical"):
                     f = feo_from_types(dtr, y[te][has], dte["lucey_theta"].to_numpy()[has], kind)

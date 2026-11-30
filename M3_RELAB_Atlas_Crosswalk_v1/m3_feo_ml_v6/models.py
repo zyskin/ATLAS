@@ -1,4 +1,4 @@
-"""Model zoo for v6: 22 regressors spanning linear, kernel, neighbour, tree,
+"""Model zoo for v6: 21 regressors spanning linear, kernel, neighbour, tree,
 boosting, neural, additive-spline and monotone-constrained families.
 
 Each entry: name -> (pipeline, small hyper-parameter grid, feature family,

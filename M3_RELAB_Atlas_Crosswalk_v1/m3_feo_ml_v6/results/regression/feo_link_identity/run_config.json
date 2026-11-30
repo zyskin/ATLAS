@@ -1,0 +1,18 @@
+{
+ "target": "feo",
+ "links": [
+  "identity"
+ ],
+ "models": null,
+ "repeats": [
+  0
+ ],
+ "weighting": "parent",
+ "cap": 100.0,
+ "tag": "link_identity",
+ "n_jobs": 4,
+ "no_baselines": false,
+ "target_column": "feo_wt_percent_mean",
+ "n_spectra": 523,
+ "n_parents": 107
+}

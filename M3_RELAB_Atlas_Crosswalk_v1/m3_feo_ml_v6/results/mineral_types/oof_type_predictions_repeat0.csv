@@ -1,0 +1,1023 @@
+measurement_id,i_atlas_sample,true_type,specimen_name,fine_class,legacy_rules_v1,optimized_rules,decision_tree_d4,decision_tree_d6,nearest_centroid,lda,logistic,svc_rbf_shape,random_forest_shape,random_forest_raw
+c0ls149,79221,soil_mare,79221 bulk 125-250 um,soil_mare,pyroxene,breccia,soil_mare,breccia,soil_mare,soil_mare,soil_mare,breccia,breccia,breccia
+c0ls152,79221,soil_mare,79221 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_mare,breccia,olivine,soil_mare,pyroxene,soil_mare,soil_highland,soil_mare,soil_highland,soil_highland,breccia
+c10ls8,60019,breccia,"60019,215 E2",breccia,pyroxene,breccia,soil_highland,soil_highland,breccia,breccia,pyroxene,breccia,soil_highland,pyroxene
+c1dd35,12021,pyroxene,"Apollo 12 Mare Basalt: 12021,257 coarse particles ~100 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,glass,glass,soil_mare,pyroxene,pyroxene
+c1dd36,12021,pyroxene,"Apollo 12 Mare Basalt: 12021,258 coarse particles ~50 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1gl15,60019,breccia,"60019,215 Clast G1",breccia,pyroxene,breccia,soil_highland,breccia,breccia,breccia,pyroxene,breccia,breccia,breccia
+c1lr01,67627,breccia,"67627,13",breccia,soil,olivine,glass,pyroxene,glass,breccia,breccia,breccia,breccia,soil_highland
+c1lr02,67627,breccia,"67627,17",breccia,soil,olivine,glass,pyroxene,glass,breccia,breccia,breccia,pyroxene,glass
+c1lr03,69935,breccia,"69935,87",breccia,soil,soil_mare,glass,pyroxene,breccia,breccia,breccia,pyroxene,pyroxene,glass
+c1lr04,69935,breccia,"69935,88",breccia,breccia,glass,glass,plagioclase,breccia,breccia,breccia,breccia,breccia,breccia
+c1lr10,12001,soil_mare,"12001,853",soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr101,64801,soil_highland,"64801,155",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr102,64801,soil_highland,"64801,160",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia,breccia,soil_highland,soil_highland
+c1lr103,64801,soil_highland,"64801,165",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr104,62231,soil_highland,"62231,35",soil_highland,plagioclase,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1lr105,61221,soil_highland,"61221,156",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1lr106,61221,soil_highland,"61221,160",soil_highland,pyroxene,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia
+c1lr107,61221,soil_highland,"61221,165",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1lr108,61221,soil_highland,"61221,170",soil_highland,plagioclase,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr109,61141,soil_highland,"61141,75",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr11,12001,soil_mare,"12001,854",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr111,61141,soil_highland,"61141,84",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr112,61141,soil_highland,"61141,89",soil_highland,plagioclase,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr113,67461,soil_highland,"67461,142",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1lr114,67461,soil_highland,"67461,146 20-45 um",soil_highland,pyroxene,breccia,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1lr115,67461,soil_highland,"67461,151",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr116,67461,soil_highland,"67461,155",soil_highland,plagioclase,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr117,67481,soil_highland,"67481,70",soil_highland,plagioclase,soil_highland,breccia,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr118,67481,soil_highland,"67481,74",soil_highland,olivine,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr119,67481,soil_highland,"67481,79",soil_highland,breccia,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr12,15041,soil_mare,"15041,210",soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr120,67481,soil_highland,"67481,84",soil_highland,plagioclase,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr121,-1,soil_mare,Luna 24 20-45 um,soil_mare,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr122,-2,soil_mare,Luna 24 10-20 um,soil_mare,breccia,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr123,-3,soil_mare,Luna 24 <10 um,soil_mare,breccia,soil_highland,soil_mare,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1lr124,-4,soil_highland,Luna 20 20-45 um,soil_highland,olivine,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr125,-5,soil_highland,Luna 20 10-20 um,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr126,-6,soil_highland,Luna 20 <10 um,soil_highland,breccia,soil_highland,glass,glass,glass,glass,soil_highland,soil_mare,soil_mare,breccia
+c1lr127,-7,soil_mare,Luna 16 20-45 um,soil_mare,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia,soil_mare,soil_mare
+c1lr128,-8,soil_mare,Luna 16 <10 um,soil_mare,soil,soil_highland,soil_mare,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c1lr129,-9,soil_mare,Luna 16 10-20 um,soil_mare,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr13,15041,soil_mare,"15041,211",soil_mare,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr130,74002,glass,"74002,339",glass,pyroxene,glass,glass,glass,soil_mare,soil_mare,glass,glass,glass,glass
+c1lr131,74002,glass,"74002,2216",glass,pyroxene,olivine,soil_mare,soil_mare,soil_mare,soil_mare,glass,glass,glass,glass
+c1lr132,74002,glass,"74002,2217",glass,pyroxene,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,glass,glass,glass
+c1lr133,74002,glass,"74002,2218",glass,breccia,olivine,soil_mare,soil_mare,soil_highland,soil_mare,olivine,soil_mare,soil_mare,soil_mare
+c1lr134,74002,glass,"74002,2219",glass,soil,olivine,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr135,-10,soil_mare,"Luna 24, 24160",soil_mare,pyroxene,breccia,soil_mare,breccia,soil_mare,soil_mare,breccia,breccia,soil_mare,breccia
+c1lr136,69003,soil_highland,"69003,9 bulk",soil_highland,soil,soil_mare,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c1lr137,69004,soil_highland,"69004,44 <250 um",soil_highland,breccia,soil_mare,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c1lr138a,69921,soil_highland,"69921,33 <10 um",soil_highland,breccia,soil_highland,glass,glass,glass,soil_highland,soil_highland,soil_mare,soil_mare,soil_highland
+c1lr138b,69921,soil_highland,"69921,33 10-20 um",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr138c,69921,soil_highland,"69921,33 20-45 um",soil_highland,olivine,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c1lr138d,69921,soil_highland,"69921,33 <45 um",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr138e,69921,soil_highland,"69921,33 <250 um",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr139a,69941,soil_highland,"69941,41 <10 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c1lr139b,69941,soil_highland,"69941,41 10-20 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c1lr139c,69941,soil_highland,"69941,41 20-45 um",soil_highland,olivine,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c1lr139d,69941,soil_highland,"69941,41 <45 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr139e,69941,soil_highland,"69941,41 <250 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr14,72415,olivine,"72415,64c",olivine_separate,pyroxene,olivine,glass,soil_highland,olivine,olivine,olivine,olivine,olivine,plagioclase
+c1lr15,10084,soil_mare,"10084,1946",soil_mare,olivine,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr152,15058,pyroxene,"15058,276 bulk B <125 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr153,15058,pyroxene,"15058,276 bulk A 125-250 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr154,15555,pyroxene,"15555,965 bulk <125 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr156,70017,pyroxene,"70017,535 bulk <125 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr158,70035,pyroxene,"70035,188 bulk <125 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr168,15555,pyroxene,"15555,965 reddish-brown pyroxene B",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr169,15555,olivine,"15555,965 olivine B",olivine_separate,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine
+c1lr17,79221,soil_mare,"79221,103",soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia,soil_mare,soil_mare
+c1lr170,15555,pyroxene,"15555,965 light-brown pyroxene B",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr171,15555,plagioclase,"15555,965 plagioclase B",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr172,15058,pyroxene,"15058,276 brown pyroxene",pyroxene_separate,pyroxene,pyroxene,pyroxene,olivine,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr173,15058,pyroxene,"15058,276 green pyroxene",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr174,15058,plagioclase,"15058,276 plagioclase",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr175,70017,pyroxene,"70017,535 deep-brown pyroxene B",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr176,70017,pyroxene,"70017,535 light-brown pyroxene B",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr177,70017,plagioclase,"70017,535 plagioclase B",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr178,70017,opaque,"70017,535 ilmenite",ilmenite_separate,spinel,opaque,opaque,opaque,opaque,opaque,opaque,olivine,opaque,opaque
+c1lr179,70035,pyroxene,"70035,188 deep-brown pyroxene B",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr18,79221,soil_mare,"79221,104",soil_mare,olivine,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c1lr180,70035,pyroxene,"70035,188 light-brown pyroxene B",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr181,70035,plagioclase,"70035,188 plagioclase B",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr182,70035,opaque,"70035,188 ilmenite",ilmenite_separate,spinel,opaque,soil_mare,soil_mare,pyroxene,opaque,pyroxene,breccia,pyroxene,opaque
+c1lr183,62241,plagioclase,"62241,21 plagioclase B",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr19,15071,soil_mare,"15071,157",soil_mare,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr20,15071,soil_mare,"15071,156",soil_mare,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr204,15058,pyroxene,"15058,276 bulk D <45 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr205,15555,pyroxene,"15555,965 bulk D <45 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,breccia,pyroxene,pyroxene,pyroxene,breccia
+c1lr206,70017,pyroxene,"70017,535 bulk D <45 um",basalt,breccia,breccia,soil_mare,breccia,soil_highland,soil_highland,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr207,70035,pyroxene,"70035,188 bulk D <45 um",basalt,breccia,breccia,breccia,plagioclase,soil_highland,soil_highland,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr208,15058,pyroxene,"15058,276 brown pyroxene D <45 um",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr209,15058,pyroxene,"15058,276 green pyroxene D <45 um",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr21,10084,soil_mare,"10084,1948",soil_mare,soil,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr210,15058,plagioclase,"15058,276 plagioclase D <45 um",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr211,15555,pyroxene,"15555,965 reddish-brown pyroxene D <45 um",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr212,15555,olivine,"15555,965 olivine D <45 um",olivine_separate,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine
+c1lr213,15555,pyroxene,"15555,965 light-brown pyroxene D <45 um",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr214,15555,plagioclase,"15555,965 plagioclase D <45 um",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr215,70017,pyroxene,"70017,535 deep-brown pyroxene D <45 um",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr216,70017,pyroxene,"70017,535 light-brown pyroxene D <45 um",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr217,70017,plagioclase,"70017,535 plagioclase D <45 um",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr218,70017,opaque,"70017,535 ilmenite D <45 um",ilmenite_separate,spinel,opaque,opaque,opaque,opaque,opaque,opaque,opaque,opaque,opaque
+c1lr219,70035,pyroxene,"70035,188 dark-brown pyroxene D <45 um",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr22,79221,soil_mare,"79221,105",soil_mare,soil,glass,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr220,70035,pyroxene,"70035,188 light-brown pyroxene D <45 um",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr221,70035,plagioclase,"70035,188 plagioclase D <45 um",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr222,70035,opaque,"70035,188 ilmenite D <45 um",ilmenite_separate,spinel,opaque,opaque,opaque,opaque,opaque,opaque,opaque,opaque,soil_mare
+c1lr223,62241,plagioclase,"62241,21 plagioclase D <45 um",plagioclase_separate,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr224,15415,plagioclase,"15415,60 plagioclase B",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr225,72415,olivine,"72415,64 olivine D",olivine_separate,pyroxene,olivine,pyroxene,pyroxene,olivine,olivine,olivine,olivine,breccia,olivine
+c1lr226,76535,plagioclase,"76535,93 plagioclase B",plagioclase_separate,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr227,76535,olivine,"76535,94 olivine B",olivine_separate,olivine,olivine,plagioclase,plagioclase,olivine,olivine,olivine,olivine,olivine,olivine
+c1lr228,15058,pyroxene,"15058,276 bulk E <125 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr229,60015,plagioclase,60015 plagioclase 75-150 um,plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr23,70181,soil_mare,"70181,136",soil_mare,pyroxene,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr230,-11,soil_mare,"14003,96 Respirable",soil_mare,breccia,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr231,-12,soil_mare,"14003,96 Median size 1.7 um",soil_mare,breccia,breccia,soil_mare,pyroxene,soil_highland,soil_highland,glass,breccia,soil_highland,soil_highland
+c1lr232,-13,soil_mare,"14003,96 Median size 2.7 um",soil_mare,breccia,breccia,glass,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_highland
+c1lr233,-14,soil_mare,"14003,96 Median size 6.7 um",soil_mare,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr234,-15,soil_mare,"14003,96 Median size 16.7 um",soil_mare,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland
+c1lr235,60025,plagioclase,"60025,885 bulk",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr235c,60025,plagioclase,"60025,885 45-75 um",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr236,65315,plagioclase,"65315,153 bulk",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr236c,65315,plagioclase,"65315,153 45-75 um",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr237,60015,plagioclase,"60015,801 bulk",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,breccia,plagioclase,plagioclase
+c1lr237c,60015,plagioclase,"60015,801 45-75 um",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr238,69955,plagioclase,"69955,65 bulk",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr238c,69955,plagioclase,"69955,65 45-75 um",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr24,70181,soil_mare,"70181,137",soil_mare,olivine,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr240c,60025,plagioclase,"60025,885 Plag Sep",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr241c,65315,plagioclase,"65315,153 Plag Sep",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr242c,60015,plagioclase,"60015,801 Plag Sep",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr243c,69955,plagioclase,"69955,65 Plag Sep",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr244b,60025,plagioclase,"60025,885 <45 um",anorthosite,breccia,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr244c,60025,plagioclase,"60025,885 45-75 um",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr245b,65315,plagioclase,"65315, 153 <45 um",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr245c,65315,plagioclase,"65315, 153 45-75 um",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr246b,60015,plagioclase,"60015,801 <45 um",anorthosite,breccia,soil_highland,olivine,breccia,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr246c,60015,plagioclase,"60015,801 45-75 um",anorthosite,breccia,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr247b,69955,plagioclase,"69955, 65 <45 um",anorthosite,breccia,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr247c,69955,plagioclase,"69955, 65 45-75 um",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr248a,70215,pyroxene,"70215,345 <45 um",basalt,breccia,plagioclase,soil_mare,soil_mare,glass,pyroxene,pyroxene,soil_mare,soil_mare,pyroxene
+c1lr248b,70215,pyroxene,"70215,345 >125 um",basalt,soil,breccia,glass,breccia,glass,pyroxene,breccia,breccia,pyroxene,breccia
+c1lr249a,71055,pyroxene,"71055,239 <45 um",basalt,pyroxene,breccia,glass,soil_highland,soil_highland,soil_highland,pyroxene,pyroxene,pyroxene,soil_highland
+c1lr249b,71055,pyroxene,"71055,239 >125 um",basalt,pyroxene,glass,glass,soil_highland,pyroxene,soil_mare,soil_mare,pyroxene,pyroxene,breccia
+c1lr25,70181,soil_mare,"70181,138",soil_mare,soil,soil_mare,glass,soil_highland,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr250a,74275,pyroxene,"74275,335 <45 um",basalt,breccia,soil_highland,glass,soil_highland,soil_highland,pyroxene,pyroxene,soil_mare,pyroxene,soil_highland
+c1lr250b,74275,pyroxene,"74275,335 >125 um",basalt,olivine,breccia,glass,soil_highland,soil_highland,pyroxene,pyroxene,pyroxene,breccia,soil_mare
+c1lr251a,75075,pyroxene,"75075,197 <45 um",basalt,pyroxene,breccia,soil_highland,soil_highland,soil_highland,soil_highland,pyroxene,pyroxene,pyroxene,pyroxene
+c1lr251b,75075,pyroxene,"75075,197 >125 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,soil_mare,pyroxene,pyroxene,pyroxene,breccia
+c1lr252a,78598,pyroxene,"78598,7 <45 um",basalt,soil,soil_mare,soil_mare,soil_mare,glass,breccia,glass,breccia,breccia,soil_highland
+c1lr252b,78598,pyroxene,"78598,7 >125 um",basalt,soil,soil_mare,soil_mare,pyroxene,soil_mare,breccia,breccia,breccia,breccia,breccia
+c1lr253,61016,plagioclase,"61016,538 (about <200 um, 21 mg)",anorthosite,plagioclase,plagioclase,soil_mare,pyroxene,plagioclase,breccia,plagioclase,pyroxene,plagioclase,breccia
+c1lr254,60055,plagioclase,"60055,27 (about <200 um, 171 mg)",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr255,60215,plagioclase,"60215,65 (about <500 um, 168 mg)",anorthosite,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1lr256,61016,plagioclase,"61016,542 large fragments",anorthosite,pyroxene,breccia,soil_mare,pyroxene,breccia,breccia,pyroxene,breccia,breccia,glass
+c1lr26,71061,soil_mare,"71061,139",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr27,71061,soil_mare,"71061,140",soil_mare,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,pyroxene,soil_mare,soil_highland
+c1lr28,71501,soil_mare,"71501,226",soil_mare,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr29,71501,soil_mare,"71501,227",soil_mare,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr30,12030,soil_mare,"12030,146",soil_mare,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass,soil_highland,soil_highland,soil_highland
+c1lr31,12030,soil_mare,"12030,145",soil_mare,pyroxene,breccia,soil_highland,soil_highland,soil_mare,soil_mare,breccia,breccia,soil_highland,soil_highland
+c1lr32,12030,soil_mare,"12030,144",soil_mare,pyroxene,breccia,soil_highland,soil_highland,breccia,breccia,breccia,breccia,soil_highland,pyroxene
+c1lr33,10068,breccia,"10068,139",breccia,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia,breccia,breccia
+c1lr34,10068,breccia,"10068,140",breccia,olivine,soil_mare,soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,breccia,breccia
+c1lr38,68501,soil_highland,"68501,601 <10 um",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland
+c1lr39,79221,soil_mare,"79221,118",soil_mare,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare
+c1lr40,79221,soil_mare,"79221,131",soil_mare,olivine,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr41,79221,soil_mare,"79221,136",soil_mare,soil,glass,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr42,68501,soil_highland,"68501,601",soil_highland,olivine,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr43,68501,soil_highland,"68501,601",soil_highland,pyroxene,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c1lr44,68501,soil_highland,"68501,601",soil_highland,pyroxene,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr49,79221,soil_mare,"79221,126",soil_mare,breccia,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr50,74001,soil_mare,"74001,439",soil_mare,soil,olivine,plagioclase,plagioclase,glass,glass,glass,breccia,glass,glass
+c1lr51,74220,glass,"74220,806",glass,pyroxene,glass,glass,glass,glass,glass,glass,glass,glass,soil_highland
+c1lr52,15401,glass,"15401,136",glass,pyroxene,breccia,glass,soil_highland,breccia,breccia,breccia,breccia,breccia,breccia
+c1lr57,71061,soil_mare,"71061,158",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr58,71061,soil_mare,"71061,15",soil_mare,breccia,soil_mare,soil_mare,soil_mare,glass,soil_highland,pyroxene,pyroxene,pyroxene,soil_mare
+c1lr59,71061,soil_mare,"71061,163",soil_mare,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,pyroxene,pyroxene,soil_mare
+c1lr60,71061,soil_mare,"71061,168",soil_mare,breccia,olivine,soil_mare,pyroxene,glass,glass,pyroxene,pyroxene,pyroxene,soil_highland
+c1lr68,10084,soil_mare,"10084,1960",soil_mare,breccia,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr70,10084,soil_mare,"10084,1962 10-20 um",soil_mare,olivine,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr71,10084,soil_mare,"10084,1963 <10 um",soil_mare,soil,soil_mare,glass,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr89,14163,soil_highland,"14163,888",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland
+c1lr90,14163,soil_highland,"14163,892",soil_highland,pyroxene,breccia,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1lr91,14163,soil_highland,"14163,897",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland,soil_mare,soil_mare,soil_highland,soil_highland
+c1lr92,14163,soil_highland,"14163,902",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland
+c1lr93,14141,soil_highland,"14141,156",soil_highland,pyroxene,breccia,breccia,breccia,soil_highland,soil_highland,soil_highland,breccia,breccia,soil_highland
+c1lr94,14141,soil_highland,"14141,160",soil_highland,pyroxene,breccia,breccia,plagioclase,soil_mare,breccia,soil_mare,soil_mare,breccia,soil_highland
+c1lr95,14141,soil_highland,"14141,165",soil_highland,pyroxene,breccia,breccia,soil_highland,soil_highland,breccia,breccia,breccia,breccia,soil_highland
+c1lr96,14141,soil_highland,"14141,170",soil_highland,plagioclase,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr97,62231,soil_highland,"62231,21",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr98,62231,soil_highland,"62231,25",soil_highland,breccia,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1lr99,62231,soil_highland,"62231,30",soil_highland,breccia,soil_highland,soil_mare,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls01,15555,pyroxene,"15555,798",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1ls03,72415,olivine,"72415,64",dunite,pyroxene,olivine,olivine,olivine,olivine,olivine,plagioclase,pyroxene,olivine,pyroxene
+c1ls04,76535,plagioclase,"76535,93",plagioclase_separate,olivine,olivine,soil_mare,pyroxene,glass,breccia,breccia,breccia,pyroxene,pyroxene
+c1ls05,72415,olivine,"72415,64b clear olivine separate",olivine_separate,pyroxene,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine
+c1ls06,76535,olivine,"76535,94",olivine_separate,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine
+c1ls08,60019,breccia,"60019,215 Clast A",breccia,pyroxene,breccia,plagioclase,olivine,breccia,breccia,breccia,breccia,breccia,olivine
+c1ls09,12063,pyroxene,"12063,199",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1ls10,67455,breccia,"67455,63",breccia,pyroxene,breccia,olivine,plagioclase,breccia,soil_highland,breccia,breccia,breccia,soil_highland
+c1ls105,61141,soil_highland,"61141,55 <150 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls106,61501,soil_highland,"61501,26 <150 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls107,62281,soil_highland,"62281,73 <150 um",soil_highland,breccia,soil_highland,glass,plagioclase,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls108,63341,soil_highland,"63341,83 <150 um",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls109,63501,soil_highland,"63501,20 <150 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls11,15415,plagioclase,"15415,60",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1ls110,64421,soil_highland,"64421,141 <150 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls111,65501,soil_highland,"65501,19 <150 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls112,-16,soil_highland,"65701,153 <150 um",soil_highland,breccia,soil_highland,glass,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls113,65901,soil_highland,"65901,23 <150 um",soil_highland,breccia,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls114,66031,soil_highland,"66031,66 <150 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls115,67461,soil_highland,"67461,162 <150 um",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1ls116,67701,soil_highland,"67701,37 <150 um",soil_highland,plagioclase,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls117,68121,soil_highland,"68121,18 <150 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls118,69921,soil_highland,"69921,14 <150 um",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls119,69961,soil_highland,"69961,135 <150 um",soil_highland,breccia,soil_highland,glass,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls12,78235,pyroxene,"78235,9002A pyroxene separate",pyroxene_separate,pyroxene,pyroxene,opaque,opaque,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1ls120,12030,soil_mare,"12030,188 <150 um",soil_mare,pyroxene,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_mare
+c1ls121,12032,soil_mare,"12032,365 <150 um",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare
+c1ls122,12033,soil_mare,"12033,52 <150 um",soil_mare,pyroxene,breccia,soil_mare,breccia,breccia,soil_highland,breccia,breccia,soil_mare,soil_highland
+c1ls123,12037,pyroxene,"12037,29 <150 um",basalt,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,glass
+c1ls124,14141,soil_highland,"14141,21 <150 um",soil_highland,pyroxene,breccia,breccia,soil_highland,breccia,breccia,soil_highland,breccia,breccia,breccia
+c1ls125,15401,soil_highland,"15401,137 <150 um",soil_highland,pyroxene,breccia,glass,soil_highland,breccia,breccia,breccia,breccia,breccia,breccia
+c1ls126,15531,soil_highland,15531.22 <150 um,soil_highland,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1ls127,15601,soil_highland,"15601,356 <150 um",soil_highland,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1ls128,67511,soil_highland,"67511,24 <150 um",soil_highland,pyroxene,breccia,soil_highland,breccia,breccia,soil_highland,breccia,breccia,breccia,breccia
+c1ls129,67711,soil_highland,"67711,42 <150 um",soil_highland,breccia,soil_highland,olivine,breccia,plagioclase,soil_highland,soil_highland,plagioclase,breccia,plagioclase
+c1ls13,72415,olivine,"72415,58",dunite,olivine,glass,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls130,67960,soil_highland,"67960,36 <150 um",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1ls131,71041,soil_mare,"71041,25 <150 um",soil_mare,soil,soil_mare,glass,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,glass
+c1ls132,71061,soil_mare,"71061,174 <150 um",soil_mare,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,glass,soil_mare,soil_mare,soil_mare
+c1ls133,73131,soil_highland,"73131,4 <150 um",soil_highland,breccia,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1ls134,73241,soil_highland,"73241,87 <150 um",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1ls135,73241,soil_highland,"73241,88 <150 um",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1ls136,-17,soil_mare,"74241,4 <150 um",soil_mare,soil,soil_highland,soil_mare,breccia,soil_mare,soil_mare,breccia,soil_mare,soil_mare,soil_mare
+c1ls137,-18,soil_mare,"74261,75 <150 um",soil_mare,soil,glass,glass,soil_highland,soil_highland,soil_highland,breccia,soil_mare,soil_mare,soil_mare
+c1ls138,75061,soil_mare,"75061,22 <150 um",soil_mare,breccia,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1ls139a,61221,soil_highland,"61221,175 <25 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1ls139b,61221,soil_highland,"61221,175 25-45 um",soil_highland,olivine,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia,breccia
+c1ls139c,61221,soil_highland,"61221,175 45-90 um",soil_highland,pyroxene,soil_highland,breccia,soil_highland,breccia,breccia,breccia,soil_highland,breccia,breccia
+c1ls139d,61221,soil_highland,"61221,175 90-150 um",soil_highland,pyroxene,soil_highland,soil_highland,soil_highland,breccia,breccia,breccia,soil_highland,breccia,breccia
+c1ls14,12063,pyroxene,"12063,197",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1ls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,breccia,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c1ls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,breccia,glass,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1ls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+c1ls144,61141,soil_highland,61141 bulk 125-250 um,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls145,67461,soil_highland,67461 bulk 125-250 um,soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,breccia
+c1ls146,14259,soil_highland,14259 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare
+c1ls147,14259,soil_highland,14259 agglutinates 125-250 um (hand-picked),soil_highland,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_highland,soil_mare,soil_mare
+c1ls148,62231,soil_highland,62231.52 low agglutinates remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c1ls149,79221,soil_mare,79221 bulk 125-250 um,soil_mare,pyroxene,soil_mare,soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,breccia,soil_mare,soil_mare
+c1ls15,60019,breccia,"60019,215 Clast G1",breccia,pyroxene,breccia,soil_highland,breccia,breccia,breccia,breccia,breccia,breccia,pyroxene
+c1ls150,61141,soil_highland,61141 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c1ls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c1ls152,79221,soil_mare,79221 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_mare,soil,soil_mare,soil_mare,pyroxene,soil_mare,soil_highland,soil_mare,soil_highland,soil_highland,breccia
+c1ls153,67461,soil_highland,67461 agglutinates 125-250 um (magnetically-separated),soil_highland,breccia,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c1ls154,14259,soil_highland,14259 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,breccia,soil_highland,soil_highland,breccia,soil_mare,soil_mare,soil_highland,soil_highland,breccia
+c1ls155,61141,soil_highland,61141 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+c1ls156,67461,soil_highland,67461 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,pyroxene
+c1ls157,79221,soil_mare,79221 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,breccia,soil_mare,breccia,glass,soil_mare,breccia,breccia,breccia,breccia
+c1ls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,soil_mare
+c1ls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+c1ls16,60019,breccia,"60019,215 Spot S1",breccia,pyroxene,pyroxene,plagioclase,plagioclase,pyroxene,breccia,breccia,pyroxene,pyroxene,pyroxene
+c1ls160,14259,soil_highland,14259 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c1ls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,breccia
+c1ls162,62231,soil_highland,62231.52 agglutinates 75-125 um (magnetically-separated),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c1ls163,62231,soil_highland,62231.52 low-agglutinate remnant 75-125 um (magnetically-separated in Frantz strong-mag bin),soil_highland,pyroxene,soil_mare,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+c1ls164,62231,soil_highland,62231.52 low-agglutinate remnant 75-125 um (magnetically-separated in Frantz weak-mag bin),soil_highland,breccia,glass,soil_mare,glass,soil_highland,soil_highland,soil_highland,plagioclase,soil_highland,breccia
+c1ls165,62231,soil_highland,62231.52 bulk 75-125 um (remixed),soil_highland,olivine,glass,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls18,73217,breccia,"73217,78",breccia,pyroxene,breccia,glass,glass,breccia,breccia,breccia,breccia,breccia,breccia
+c1ls20,76255,plagioclase,"76255,72",anorthosite,olivine,soil_highland,plagioclase,plagioclase,plagioclase,soil_highland,olivine,soil_highland,soil_highland,plagioclase
+c1ls21,10003,pyroxene,"10,003,173",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1ls22,60035,breccia,"60035,21 thin section Spot 1",breccia,plagioclase,soil_highland,plagioclase,plagioclase,plagioclase,plagioclase,olivine,plagioclase,plagioclase,olivine
+c1ls25,67455,plagioclase,"67455,106",plagioclase_separate,plagioclase,soil_highland,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1ls26,60025,plagioclase,"60025,125",anorthosite,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1ls27,15415,plagioclase,"15415,15",anorthosite,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1ls28,76015,breccia,"76015,191",breccia,pyroxene,breccia,olivine,breccia,olivine,breccia,breccia,breccia,breccia,breccia
+c1ls29,73155,breccia,"73155,53",breccia,pyroxene,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia
+c1ls34,12002,pyroxene,"12002,440",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,breccia
+c1ls35,77075,pyroxene,"77075,141",norite,breccia,soil_highland,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,soil_highland,soil_highland
+c1ls39,72435,breccia,"72435,77",breccia,pyroxene,breccia,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,breccia,breccia
+c1ls46,10084,breccia,"10084,1777",breccia_powder,soil,glass,glass,soil_highland,soil_mare,soil_highland,soil_highland,breccia,breccia,breccia
+c1ls48,10084,breccia,"10084,1779",breccia_powder,pyroxene,breccia,glass,soil_highland,soil_mare,breccia,breccia,soil_mare,breccia,soil_mare
+c1ls49,10084,breccia,"10084,1780",breccia_powder,olivine,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1ls50,14141,soil_highland,"14141,141",soil_highland,pyroxene,breccia,breccia,soil_highland,breccia,soil_highland,soil_highland,breccia,breccia,breccia
+c1ls51,79221,soil_mare,"79221,91",soil_mare,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare
+c1ls52,75035,pyroxene,"75035,207",basalt,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,pyroxene,pyroxene,soil_mare,soil_highland
+c1ls53,71501,soil_mare,"71501,5",soil_mare,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1ls54,14148,soil_highland,"14148,178",soil_highland,breccia,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1ls55,69961,soil_highland,"69961,144",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls56,75080,soil_mare,"75080,43",soil_mare,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1ls57,68501,soil_highland,"68501,601 bulk",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1ls58,15301,soil_mare,"15301,329",soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,glass
+c1ls59,15261,soil_mare,"15261,208",soil_mare,breccia,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_highland,soil_mare
+c1ls60,15601,soil_mare,"15601,340",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia,soil_mare,soil_mare
+c1ls77,76215,breccia,"76215,113",breccia,pyroxene,breccia,plagioclase,breccia,olivine,breccia,breccia,breccia,breccia,breccia
+c1ls79,76295,breccia,"76295,123",breccia,pyroxene,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia
+c1ls84,10020,pyroxene,"10020,221",basalt,pyroxene,glass,glass,pyroxene,breccia,breccia,breccia,breccia,breccia,pyroxene
+c1ls85,75035,pyroxene,"75,035,206",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c1ls86,12063,plagioclase,"12063,198",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c1ls87,67729,breccia,"67729,19",breccia,soil,olivine,soil_mare,pyroxene,breccia,breccia,breccia,breccia,breccia,soil_highland
+c1ls88,12032,glass,"12032,354",glass,soil,soil_mare,soil_mare,glass,breccia,breccia,glass,glass,glass,breccia
+c1ls89,67095,breccia,"67095,108",breccia,pyroxene,soil_mare,soil_mare,glass,breccia,breccia,breccia,soil_highland,plagioclase,plagioclase
+c1ls91,78235,plagioclase,"78235,9002C",plagioclase_separate,pyroxene,breccia,soil_highland,soil_highland,breccia,breccia,breccia,soil_highland,soil_highland,pyroxene
+c1ls92,76055,breccia,"76055,78",breccia,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,breccia,pyroxene,breccia,pyroxene,pyroxene
+c1ls93,12033,glass,"12033,604",glass,spinel,soil_mare,soil_mare,glass,breccia,soil_highland,glass,glass,glass,soil_highland
+c1ls94,68815,breccia,"68,815,384",breccia,olivine,glass,glass,pyroxene,breccia,breccia,breccia,breccia,breccia,glass
+c1ls95,67475,breccia,"67475,219",breccia,spinel,glass,glass,glass,glass,breccia,glass,breccia,glass,glass
+c1ls96,15445,breccia,"15445,261",breccia,spinel,soil_mare,soil_highland,pyroxene,glass,glass,glass,breccia,soil_highland,glass
+c1ls97,64455,breccia,"64,455,128",breccia,breccia,soil_mare,soil_mare,pyroxene,glass,breccia,glass,breccia,pyroxene,breccia
+c1ls99,72255,breccia,"72255,338",breccia,pyroxene,breccia,breccia,soil_highland,breccia,breccia,glass,breccia,breccia,soil_highland
+c1lu05,-19,breccia,2014 bulk,breccia,breccia,breccia,breccia,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia,soil_highland
+c1lu06,-20,breccia,Luna 16 soil 1637 bulk <250 um,breccia,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia,soil_mare,soil_mare
+c1lu07,-21,soil_highland,2014 Luna 20 soil agglutinate separate 100-1000 um,soil_highland,soil,glass,glass,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c1sn05,70181,soil_mare,"70181,138 Freon Limit Exp.",soil_mare,soil,soil_mare,glass,soil_highland,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c1sn06,70181,soil_mare,"70181,138 Freon Extend Exp.",soil_mare,soil,glass,glass,soil_highland,glass,glass,soil_mare,soil_mare,soil_mare,soil_mare
+c2gl15,60019,breccia,"60019,215 Clast G2",breccia,pyroxene,breccia,plagioclase,plagioclase,pyroxene,breccia,breccia,breccia,breccia,pyroxene
+c2lr01,67627,breccia,"67627,13",breccia,soil,olivine,glass,pyroxene,glass,breccia,breccia,breccia,breccia,glass
+c2lr02,67627,breccia,"67627,17",breccia,soil,olivine,glass,pyroxene,glass,breccia,glass,breccia,pyroxene,pyroxene
+c2lr03,69935,breccia,"69935,87",breccia,soil,soil_mare,glass,pyroxene,breccia,breccia,breccia,pyroxene,breccia,glass
+c2lr04,69935,breccia,"69935,88",breccia,breccia,glass,glass,plagioclase,breccia,breccia,breccia,plagioclase,breccia,breccia
+c2lr114,67461,soil_highland,"67461,146 20-45 um",soil_highland,olivine,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c2lr12,15041,soil_mare,"15041,210",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr13,15041,soil_mare,"15041,211",soil_mare,breccia,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr137,69004,soil_highland,"69004,44 <250 um",soil_highland,breccia,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c2lr14,72415,olivine,"72415,64c",olivine_separate,pyroxene,olivine,glass,soil_highland,olivine,olivine,olivine,olivine,breccia,plagioclase
+c2lr16,10084,soil_mare,"10084,1947",soil_mare,olivine,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr168,15555,pyroxene,"15555,965 reddish-brown pyroxene B",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c2lr169,15555,olivine,"15555,965 olivine B",olivine_separate,breccia,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine
+c2lr17,79221,soil_mare,"79221,103",soil_mare,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare
+c2lr170,15555,pyroxene,"15555,965 light-brown pyroxene B",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c2lr171,15555,plagioclase,"15555,965 plagioclase B",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c2lr18,79221,soil_mare,"79221,104",soil_mare,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr204,15058,pyroxene,"15058,276 bulk D <45 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c2lr205,15555,pyroxene,"15555,965 bulk D <45 um",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,breccia,pyroxene,pyroxene,pyroxene,breccia
+c2lr206,70017,pyroxene,"70017,535 bulk D <45 um",basalt,breccia,breccia,soil_mare,breccia,soil_highland,soil_highland,pyroxene,pyroxene,pyroxene,pyroxene
+c2lr207,70035,pyroxene,"70035,188 bulk D <45 um",basalt,breccia,breccia,breccia,plagioclase,soil_highland,soil_highland,pyroxene,pyroxene,pyroxene,pyroxene
+c2lr210,15058,plagioclase,"15058,276 plagioclase D <45 um",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c2lr214,15555,plagioclase,"15555,965 plagioclase D <45 um",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c2lr221,70035,plagioclase,"70035,188 plagioclase D <45 um",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c2lr39,79221,soil_mare,"79221,118",soil_mare,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare
+c2lr40,79221,soil_mare,"79221,131",soil_mare,olivine,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr41,79221,soil_mare,"79221,136",soil_mare,soil,glass,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr45,70181,soil_mare,"70181,147",soil_mare,soil,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr46,70181,soil_mare,"70181,155",soil_mare,breccia,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr47,70181,soil_mare,"70181,160",soil_mare,olivine,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr48,70181,soil_mare,"70181,165",soil_mare,soil,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr52,15401,glass,"15401,136",glass,pyroxene,breccia,glass,soil_highland,breccia,breccia,breccia,breccia,breccia,breccia
+c2lr57,71061,soil_mare,"71061,158",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr73,12001,soil_mare,"12001,874 20-45 um",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr74,12001,soil_mare,"12001,875 10-20 um",soil_mare,breccia,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2lr75,12001,soil_mare,"12001,876 <10 um",soil_mare,soil,soil_highland,soil_mare,soil_mare,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland
+c2ls01,15555,pyroxene,"15555,798",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c2ls03,72415,olivine,"72415,64",dunite,pyroxene,olivine,olivine,olivine,olivine,olivine,plagioclase,pyroxene,olivine,pyroxene
+c2ls04,76535,plagioclase,"76535,93",plagioclase_separate,olivine,plagioclase,soil_mare,pyroxene,glass,plagioclase,plagioclase,breccia,plagioclase,breccia
+c2ls05,72415,olivine,"72415,64b clear olivine separate",olivine_separate,pyroxene,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine
+c2ls08,60019,breccia,"60019,215 Clast A",breccia,pyroxene,breccia,soil_mare,pyroxene,breccia,breccia,breccia,breccia,breccia,olivine
+c2ls09,12063,pyroxene,"12063,199",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c2ls10,67455,breccia,"67455,63",breccia,pyroxene,breccia,olivine,plagioclase,breccia,soil_highland,breccia,breccia,breccia,soil_highland
+c2ls11,15415,plagioclase,"15415,60",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c2ls12,78235,pyroxene,"78235,9002A pyroxene separate",pyroxene_separate,pyroxene,pyroxene,opaque,opaque,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c2ls13,72415,olivine,"72415,58",dunite,breccia,glass,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c2ls14,12063,pyroxene,"12063,197",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c2ls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+c2ls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c2ls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,breccia,glass,breccia,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+c2ls144,61141,soil_highland,61141 bulk 125-250 um,soil_highland,breccia,soil_highland,glass,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c2ls145,67461,soil_highland,67461 bulk 125-250 um,soil_highland,pyroxene,soil_highland,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,breccia
+c2ls146,14259,soil_highland,14259 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare
+c2ls148,62231,soil_highland,62231.52 low agglutinates remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c2ls149,79221,soil_mare,79221 bulk 125-250 um,soil_mare,pyroxene,breccia,soil_mare,breccia,glass,soil_mare,soil_mare,breccia,breccia,soil_mare
+c2ls15,60019,breccia,"60019,215 Clast G1",breccia,pyroxene,breccia,plagioclase,olivine,breccia,breccia,breccia,breccia,breccia,pyroxene
+c2ls150,61141,soil_highland,61141 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c2ls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c2ls152,79221,soil_mare,79221 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_mare,breccia,glass,soil_mare,pyroxene,soil_mare,soil_highland,soil_mare,breccia,soil_highland,breccia
+c2ls153,67461,soil_highland,67461 agglutinates 125-250 um (magnetically-separated),soil_highland,breccia,glass,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c2ls154,14259,soil_highland,14259 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,breccia,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,breccia
+c2ls155,61141,soil_highland,61141 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c2ls156,67461,soil_highland,67461 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,pyroxene
+c2ls157,79221,soil_mare,79221 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,breccia,soil_mare,breccia,glass,soil_mare,soil_mare,breccia,breccia,soil_mare
+c2ls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,pyroxene,soil_mare,soil_mare
+c2ls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_mare,glass,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+c2ls16,60019,breccia,"60019,215 Spot S2",breccia,pyroxene,soil_mare,soil_highland,breccia,breccia,breccia,soil_highland,breccia,soil_highland,soil_highland
+c2ls160,14259,soil_highland,14259 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c2ls162,62231,soil_highland,62231.52 agglutinates 75-125 um (magnetically-separated),soil_highland,soil,glass,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c2ls163,62231,soil_highland,62231.52 low-agglutinate remnant 75-125 um (magnetically-separated in Frantz strong-mag bin),soil_highland,pyroxene,soil_mare,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+c2ls164,62231,soil_highland,62231.52 low-agglutinate remnant 75-125 um (magnetically-separated in Frantz weak-mag bin),soil_highland,breccia,glass,soil_mare,glass,soil_highland,soil_highland,soil_highland,plagioclase,breccia,breccia
+c2ls165,62231,soil_highland,62231.52 bulk 75-125 um (remixed),soil_highland,breccia,glass,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+c2ls18,73217,breccia,"73217,78",breccia,pyroxene,breccia,glass,glass,breccia,breccia,breccia,breccia,breccia,breccia
+c2ls20,76255,plagioclase,"76255,72",anorthosite,olivine,soil_highland,plagioclase,plagioclase,plagioclase,soil_highland,olivine,soil_highland,soil_highland,plagioclase
+c2ls22,60035,breccia,"60035,21 thin section Spot 2",breccia,plagioclase,soil_highland,plagioclase,plagioclase,plagioclase,plagioclase,olivine,plagioclase,plagioclase,olivine
+c2ls25,67455,plagioclase,"67455,106",plagioclase_separate,plagioclase,soil_highland,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c2ls26,60025,plagioclase,"60025,125",anorthosite,plagioclase,soil_highland,plagioclase,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c2ls27,15415,plagioclase,"15415,15",anorthosite,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,olivine
+c2ls28,76015,breccia,"76015,191",breccia,pyroxene,breccia,olivine,breccia,olivine,breccia,breccia,breccia,breccia,breccia
+c2ls29,73155,breccia,"73155,53",breccia,pyroxene,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia
+c2ls30,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_mare,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c2ls34,12002,pyroxene,"12002,440",basalt,pyroxene,glass,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c2ls35,77075,pyroxene,"77075,141",norite,breccia,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,breccia,soil_highland,soil_highland
+c2ls39,72435,breccia,"72435,77",breccia,pyroxene,breccia,soil_highland,breccia,soil_highland,breccia,breccia,breccia,breccia,breccia
+c2ls45,10084,breccia,"10084,1776",breccia_powder,breccia,soil_mare,glass,soil_highland,soil_mare,soil_mare,breccia,soil_mare,soil_mare,breccia
+c2ls51,79221,soil_mare,"79221,91",soil_mare,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+c2ls53,71501,soil_mare,"71501,5",soil_mare,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2ls57,68501,soil_highland,"68501,601 bulk",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c2ls62,12024,soil_mare,"12024,59",soil_mare,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,glass
+c2ls76,12030,soil_mare,"12030,132",soil_mare,pyroxene,breccia,soil_highland,soil_highland,breccia,soil_highland,breccia,breccia,soil_highland,soil_mare
+c2ls77,76215,breccia,"76215,113",breccia,pyroxene,breccia,plagioclase,breccia,olivine,breccia,breccia,breccia,breccia,breccia
+c2ls78,12023,soil_mare,"12023,136",soil_mare,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c2ls79,76295,breccia,"76295,123",breccia,pyroxene,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia
+c2ls81,67941,soil_highland,"67941,69",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c2ls83,61141,soil_highland,"61141,71",soil_highland,breccia,soil_highland,glass,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c2ls88,12032,glass,"12032,354",glass,soil,soil_mare,soil_mare,glass,breccia,breccia,breccia,glass,glass,breccia
+c2ls89,67095,breccia,"67095,108",breccia,pyroxene,soil_highland,soil_highland,soil_highland,breccia,breccia,breccia,breccia,breccia,breccia
+c2ls90,67936,pyroxene,"67936,29",basalt,breccia,soil_highland,glass,plagioclase,breccia,soil_highland,plagioclase,breccia,breccia,plagioclase
+c2ls92,76055,breccia,"76055,78",breccia,pyroxene,pyroxene,olivine,breccia,pyroxene,breccia,pyroxene,breccia,pyroxene,pyroxene
+c2ls93,12033,glass,"12033,604",glass,breccia,soil_mare,soil_mare,glass,soil_mare,soil_highland,glass,glass,breccia,breccia
+c2ls94,68815,breccia,"68,815,384",breccia,pyroxene,breccia,plagioclase,plagioclase,breccia,breccia,breccia,breccia,breccia,plagioclase
+c2ls95,67475,breccia,"67475,219",breccia,spinel,soil_mare,glass,glass,glass,glass,glass,glass,glass,glass
+c2ls96,15445,breccia,"15445,261",breccia,soil,soil_mare,soil_highland,pyroxene,glass,breccia,soil_highland,breccia,soil_highland,soil_highland
+c2ls97,64455,breccia,"64,455,128",breccia,pyroxene,breccia,soil_highland,breccia,breccia,breccia,breccia,breccia,plagioclase,breccia
+c2ls98,78235,pyroxene,"78235,31",norite,soil,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c2lu05,-22,breccia,2014 200-900 um,breccia,pyroxene,breccia,soil_highland,soil_highland,breccia,breccia,pyroxene,soil_highland,soil_highland,breccia
+c2lu06,-23,breccia,Luna 16 soil 1637 100-250 um,breccia,breccia,soil_mare,soil_mare,breccia,glass,breccia,breccia,breccia,breccia,pyroxene
+c2lu07,-24,soil_highland,2014 Luna 20 soil 250-1000 um,soil_highland,pyroxene,breccia,glass,soil_highland,breccia,breccia,breccia,soil_highland,soil_highland,pyroxene
+c31l15,60019,breccia,"60019,215 Clast G5",breccia,spinel,soil_highland,soil_mare,pyroxene,breccia,breccia,breccia,breccia,soil_mare,soil_mare
+c32l15,60019,breccia,"60019,215 Clast G5",breccia,breccia,soil_highland,soil_mare,breccia,glass,soil_highland,glass,breccia,breccia,pyroxene
+c3gl15,60019,breccia,"60019,215 Clast G3",breccia,pyroxene,pyroxene,plagioclase,plagioclase,pyroxene,breccia,breccia,pyroxene,breccia,breccia
+c3lr01,67627,breccia,"67627,13",breccia,soil,olivine,glass,pyroxene,glass,breccia,breccia,breccia,breccia,glass
+c3lr02,67627,breccia,"67627,17",breccia,soil,olivine,glass,pyroxene,glass,breccia,glass,breccia,pyroxene,pyroxene
+c3lr03,69935,breccia,"69935,87",breccia,soil,soil_mare,glass,pyroxene,breccia,breccia,breccia,pyroxene,pyroxene,glass
+c3lr04,69935,breccia,"69935,88",breccia,breccia,glass,glass,plagioclase,breccia,breccia,breccia,breccia,breccia,breccia
+c3lr12,15041,soil_mare,"15041,210",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c3lr15,10084,soil_mare,"10084,1946",soil_mare,olivine,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c3lr16,10084,soil_mare,"10084,1947",soil_mare,olivine,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c3lr17,79221,soil_mare,"79221,103",soil_mare,olivine,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c3lr18,79221,soil_mare,"79221,104",soil_mare,olivine,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+c3lr52,15401,glass,"15401,136",glass,pyroxene,breccia,glass,soil_highland,breccia,breccia,breccia,breccia,breccia,breccia
+c3lr57,71061,soil_mare,"71061,158",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c3ls05,72415,olivine,"72415,64 olivine separate <45 um",olivine_separate,breccia,olivine,olivine,olivine,plagioclase,breccia,plagioclase,plagioclase,plagioclase,plagioclase
+c3ls08,60019,breccia,"60019,215 E2",breccia,pyroxene,breccia,soil_mare,glass,breccia,breccia,breccia,pyroxene,breccia,breccia
+c3ls09,12063,pyroxene,"12063,199",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c3ls11,15415,plagioclase,"15415,60",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c3ls13,72415,olivine,"72415,58",dunite,plagioclase,olivine,plagioclase,plagioclase,plagioclase,soil_highland,olivine,plagioclase,plagioclase,plagioclase
+c3ls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,breccia,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c3ls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c3ls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,glass,breccia,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+c3ls145,67461,soil_highland,67461 bulk 125-250 um,soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,breccia
+c3ls146,14259,soil_highland,14259 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare
+c3ls149,79221,soil_mare,79221 bulk 125-250 um,soil_mare,pyroxene,soil_mare,soil_mare,breccia,soil_mare,soil_mare,soil_mare,soil_mare,breccia,soil_mare
+c3ls15,60019,breccia,"60019,215 Clast G1",breccia,pyroxene,breccia,plagioclase,olivine,breccia,breccia,breccia,breccia,breccia,olivine
+c3ls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c3ls152,79221,soil_mare,79221 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_mare,breccia,soil_mare,soil_mare,pyroxene,soil_mare,soil_highland,soil_mare,soil_highland,soil_highland,breccia
+c3ls154,14259,soil_highland,14259 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,breccia,soil_highland,soil_highland,breccia,soil_mare,soil_mare,soil_highland,soil_highland,breccia
+c3ls155,61141,soil_highland,61141 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c3ls156,67461,soil_highland,67461 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,pyroxene
+c3ls157,79221,soil_mare,79221 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,breccia,soil_mare,breccia,soil_mare,soil_mare,soil_mare,breccia,breccia,breccia
+c3ls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,soil_mare
+c3ls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,breccia,glass,soil_mare,glass,breccia,soil_highland,soil_highland,soil_highland,breccia,glass
+c3ls16,60019,breccia,"60019,215 Spot S3",breccia,soil,glass,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,breccia,pyroxene
+c3ls162,62231,soil_highland,62231.52 agglutinates 75-125 um (magnetically-separated),soil_highland,soil,glass,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c3ls163,62231,soil_highland,62231.52 low-agglutinate remnant 75-125 um (magnetically-separated in Frantz strong-mag bin),soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,glass
+c3ls164,62231,soil_highland,62231.52 low-agglutinate remnant 75-125 um (magnetically-separated in Frantz weak-mag bin),soil_highland,breccia,glass,soil_mare,glass,soil_highland,soil_highland,soil_highland,plagioclase,breccia,breccia
+c3ls165,62231,soil_highland,62231.52 bulk 75-125 um (remixed),soil_highland,breccia,glass,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c3ls20,76255,plagioclase,"76255,72",anorthosite,pyroxene,breccia,olivine,olivine,plagioclase,breccia,breccia,soil_mare,olivine,olivine
+c3ls25,67455,plagioclase,"67455,106",plagioclase_separate,olivine,olivine,plagioclase,plagioclase,plagioclase,olivine,olivine,plagioclase,plagioclase,plagioclase
+c3ls26,60025,plagioclase,"60025,125",anorthosite,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+c3ls27,15415,plagioclase,"15415,15",anorthosite,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,olivine
+c3ls89,67095,breccia,"67095,108",breccia,breccia,olivine,soil_mare,pyroxene,breccia,breccia,glass,pyroxene,pyroxene,breccia
+c3ls90,67936,pyroxene,"67936,29",basalt,breccia,olivine,glass,glass,breccia,breccia,breccia,breccia,breccia,glass
+c3ls97,64455,breccia,"64,455,128",breccia,breccia,soil_mare,soil_mare,pyroxene,breccia,breccia,plagioclase,breccia,pyroxene,pyroxene
+c3lu05,-25,breccia,2014 100-200 um,breccia,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,soil_highland,soil_highland,breccia,breccia
+c3lu06,-26,breccia,Luna 16 siol 1637 45-100 um,breccia,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia,breccia,soil_mare
+c3lu07,-27,soil_highland,2014 Luna 20 soil 100-250 um,soil_highland,pyroxene,breccia,breccia,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c4lr39,79221,soil_mare,"79221,118",soil_mare,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c4ls05,72415,olivine,"72415,64 olivine separate <45 um",olivine_separate,breccia,olivine,olivine,olivine,plagioclase,breccia,plagioclase,plagioclase,plagioclase,plagioclase
+c4ls07,60019,breccia,"60019,214",breccia,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_mare,pyroxene,breccia,soil_highland,breccia
+c4ls08,60019,breccia,"60019,215 Side E2 Area #2 Heart-shaped area",breccia,pyroxene,breccia,soil_mare,glass,breccia,breccia,breccia,pyroxene,breccia,breccia
+c4ls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_mare,glass,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+c4ls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,olivine,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+c4ls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,breccia,glass,breccia,soil_mare,soil_highland,glass,soil_mare,soil_mare,soil_mare
+c4ls145,67461,soil_highland,67461 bulk 125-250 um,soil_highland,pyroxene,soil_highland,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,pyroxene
+c4ls146,14259,soil_highland,14259 bulk 125-250 um,soil_highland,pyroxene,breccia,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,breccia
+c4ls149,79221,soil_mare,79221 bulk 125-250 um,soil_mare,pyroxene,soil_mare,soil_mare,pyroxene,soil_mare,soil_highland,soil_mare,soil_highland,soil_mare,soil_mare
+c4ls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c4ls152,79221,soil_mare,79221 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_mare,soil,soil_mare,soil_mare,pyroxene,soil_mare,soil_highland,soil_mare,soil_highland,soil_highland,breccia
+c4ls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,glass,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+c4ls20,76255,plagioclase,"76255,72",anorthosite,olivine,soil_highland,olivine,olivine,plagioclase,plagioclase,olivine,olivine,olivine,plagioclase
+c4ls89,67095,breccia,"67095,108",breccia,pyroxene,olivine,soil_mare,pyroxene,breccia,breccia,glass,plagioclase,pyroxene,breccia
+c4ls90,67936,pyroxene,"67936,29",basalt,breccia,glass,glass,plagioclase,breccia,breccia,plagioclase,breccia,breccia,plagioclase
+c4lu05,-28,breccia,2014 45-100 um,breccia,pyroxene,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia,soil_highland
+c4lu06,-29,breccia,Luna 16 soil 1637 <45 um,breccia,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+c4lu07,-30,soil_highland,2014 Luna 20 soil residual after agglutinate separation 100-1000 um,soil_highland,pyroxene,breccia,soil_highland,soil_highland,breccia,soil_highland,breccia,soil_highland,soil_highland,soil_highland
+c5ls01,15555,pyroxene,"15555,798",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c5ls02,15555,pyroxene,"15555,799",basalt,pyroxene,breccia,glass,glass,breccia,breccia,breccia,breccia,breccia,breccia
+c5ls07,60019,breccia,"60019,214",breccia,pyroxene,breccia,opaque,opaque,pyroxene,pyroxene,pyroxene,olivine,pyroxene,breccia
+c5ls08,60019,breccia,"60019,215 Clast B",breccia,breccia,plagioclase,soil_mare,pyroxene,glass,breccia,plagioclase,plagioclase,plagioclase,plagioclase
+c5ls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+c5ls145,67461,soil_highland,67461 bulk 125-250 um,soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,pyroxene
+c5ls15,60019,breccia,"60019,215 Clast G5",breccia,breccia,soil_highland,soil_mare,pyroxene,breccia,breccia,breccia,breccia,pyroxene,breccia
+c5lu05,-31,breccia,2014 <45 um,breccia,breccia,breccia,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+c6ls01,15555,pyroxene,"15555,798",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+c6ls02,15555,pyroxene,"15555,799",basalt,pyroxene,breccia,glass,glass,breccia,breccia,breccia,breccia,breccia,breccia
+c6ls07,60019,breccia,"60019,214",breccia,pyroxene,breccia,plagioclase,plagioclase,breccia,breccia,pyroxene,breccia,breccia,pyroxene
+c6ls08,60019,breccia,"60019,215 Light clast on broken small fragment from Slab E2",breccia,pyroxene,breccia,soil_highland,breccia,breccia,breccia,breccia,soil_highland,breccia,breccia
+c6ls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+c7ls08,60019,breccia,"60019,215 E2",breccia,soil,soil_mare,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+c8ls08,60019,breccia,"60019,215 Clast F",breccia,pyroxene,breccia,soil_highland,soil_highland,breccia,breccia,breccia,breccia,soil_highland,pyroxene
+ca2ls8,60019,breccia,"60019,215 Clast A",breccia,pyroxene,breccia,soil_mare,pyroxene,breccia,breccia,breccia,breccia,breccia,pyroxene
+calr01,67627,breccia,"67627,13",breccia,breccia,olivine,glass,pyroxene,soil_highland,breccia,breccia,breccia,breccia,breccia
+calr02,67627,breccia,"67627,17",breccia,plagioclase,plagioclase,glass,pyroxene,soil_highland,breccia,pyroxene,breccia,breccia,breccia
+calr03,69935,breccia,"69935,87",breccia,breccia,soil_highland,glass,plagioclase,glass,breccia,breccia,pyroxene,pyroxene,pyroxene
+calr04,69935,breccia,"69935,88",breccia,plagioclase,soil_highland,glass,plagioclase,breccia,breccia,breccia,breccia,breccia,breccia
+calr06,61161,soil_highland,61161,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+calr07,61241,soil_highland,61241,soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+calr08,72321,soil_highland,72321,soil_highland,breccia,soil_mare,soil_highland,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+calr09,12003,soil_mare,12003,soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+calr13,15041,soil_mare,"15041,211",soil_mare,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+calr239,15455,plagioclase,"15455,226 chip",anorthosite,pyroxene,breccia,olivine,olivine,breccia,glass,glass,breccia,plagioclase,breccia
+calr248,70215,pyroxene,"70215,345 cut slab",basalt,breccia,soil_mare,glass,glass,breccia,breccia,plagioclase,breccia,breccia,glass
+calr249,71055,pyroxene,"71055,239 cut slab",basalt,pyroxene,breccia,glass,soil_highland,breccia,breccia,pyroxene,breccia,pyroxene,soil_highland
+calr250,74275,pyroxene,"74275,335 cut slab",basalt,olivine,breccia,glass,soil_highland,breccia,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+calr251,75075,pyroxene,"75075,197 cut slab",basalt,pyroxene,breccia,soil_mare,pyroxene,breccia,soil_highland,pyroxene,pyroxene,pyroxene,pyroxene
+calr252,78598,pyroxene,"78598,7 cut slab",basalt,breccia,soil_mare,soil_mare,pyroxene,breccia,breccia,breccia,breccia,breccia,pyroxene
+calr257,61016,plagioclase,"61016,546 chip",anorthosite,olivine,glass,soil_mare,breccia,breccia,soil_highland,soil_highland,breccia,breccia,breccia
+calr39,79221,soil_mare,"79221,118",soil_mare,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare
+calr57,71061,soil_mare,"71061,158",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+calr73,12001,soil_mare,"12001,874 20-45 um",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cals100,60501,soil_highland,"60501,120",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cals101,62231,soil_highland,"62231,42",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cals102,63501,soil_highland,"63501,148",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cals103,66041,soil_highland,"66041,128",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cals104,67601,soil_highland,"67601,87",soil_highland,plagioclase,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cals140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cals141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+cals142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,glass,breccia,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_highland
+cals143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare
+cals151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cals158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,soil_mare
+cals159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,glass,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cals161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,breccia
+cals17,60019,breccia,"60019,9004,85 breccia powder <20 um",breccia,olivine,soil_highland,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cals19,76535,olivine,"76535,48",troctolite,pyroxene,soil_highland,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,breccia
+cals24,-32,plagioclase,"76266,75 thin section Spot A: Shocked plag area",anorthosite,plagioclase,soil_highland,plagioclase,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+cals30,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cals31,10084,breccia,"10084,255",breccia_powder,breccia,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cals32,12070,soil_mare,"12070,853",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cals33,14259,soil_highland,"14259,15",soil_highland,soil,soil_mare,soil_highland,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_highland,soil_mare
+cals49,10084,breccia,"10084,1780 <45 um",breccia_powder,olivine,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cals63,64801,soil_highland,"64801,124 <20 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,glass,soil_highland,breccia,soil_highland,soil_highland,soil_highland
+cals64,67701,soil_highland,"67701,187 <20 um",soil_highland,plagioclase,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cals69,60051,soil_highland,"60051,133",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cals70,14149,soil_highland,"14149,182",soil_highland,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cals71,14240,soil_highland,"14240,110",soil_highland,breccia,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland
+cals72,73241,soil_mare,"73241,82",soil_mare,breccia,soil_highland,glass,glass,soil_highland,soil_highland,soil_highland,breccia,soil_highland,soil_highland
+cals73,73281,soil_mare,"73281,69",soil_mare,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland
+cals74,73261,soil_mare,"73261,69",soil_mare,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,pyroxene
+cals75,72701,soil_mare,"72701,150",soil_mare,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland
+cals76,12030,soil_mare,"12030,132",soil_mare,pyroxene,breccia,soil_highland,soil_highland,breccia,soil_mare,breccia,breccia,soil_highland,soil_mare
+cals78,12023,soil_mare,"12023,136",soil_mare,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cals80,12037,pyroxene,"12037,189",basalt,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,glass
+cals81,67941,soil_highland,"67941,69",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cals83,61141,soil_highland,"61141,71",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cals87,67729,breccia,"67729,19",breccia,breccia,olivine,soil_mare,pyroxene,soil_highland,breccia,breccia,breccia,breccia,breccia
+cals88,12032,glass,"12032,354",glass,breccia,breccia,soil_mare,pyroxene,soil_highland,breccia,glass,glass,soil_highland,soil_highland
+cals89,67095,breccia,"67095,108",breccia,olivine,glass,soil_mare,pyroxene,breccia,breccia,plagioclase,pyroxene,breccia,plagioclase
+cals90,67936,pyroxene,"67936,29",basalt,breccia,soil_highland,glass,plagioclase,breccia,breccia,breccia,breccia,breccia,breccia
+cals92,76055,breccia,"76055,78",breccia,pyroxene,breccia,olivine,breccia,pyroxene,breccia,pyroxene,breccia,breccia,breccia
+cals93,12033,glass,"12033,604",glass,soil,breccia,soil_mare,breccia,soil_mare,soil_highland,breccia,breccia,soil_mare,soil_highland
+cals94,68815,breccia,"68815,384",breccia,breccia,soil_highland,glass,plagioclase,breccia,breccia,breccia,breccia,breccia,breccia
+cals95,67475,breccia,"67475,219",breccia,plagioclase,soil_highland,soil_highland,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cals96,15445,breccia,"15445,261",breccia,spinel,soil_highland,soil_highland,pyroxene,soil_highland,breccia,glass,breccia,soil_highland,breccia
+cals97,64455,breccia,"64455,128",breccia,breccia,soil_highland,soil_mare,glass,breccia,breccia,pyroxene,plagioclase,pyroxene,breccia
+cals99,72255,breccia,"72255,338",breccia,pyroxene,breccia,breccia,breccia,breccia,breccia,olivine,breccia,breccia,breccia
+calu01,-33,soil_mare,"Lunar 24 soil 24085,11 45-94 um",soil_mare,pyroxene,glass,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+calu04,-34,breccia,"24143,25",breccia,olivine,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia,breccia
+cblr02,67627,breccia,"67627,17",breccia,plagioclase,plagioclase,glass,pyroxene,soil_highland,breccia,pyroxene,breccia,breccia,breccia
+cblr03,69935,breccia,"69935,87",breccia,breccia,soil_highland,glass,plagioclase,soil_highland,breccia,glass,pyroxene,pyroxene,pyroxene
+cblr05,12030,soil_mare,"12030,58",soil_mare,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland
+cblr239,15455,plagioclase,"15455,226 chip",anorthosite,pyroxene,glass,olivine,olivine,breccia,breccia,breccia,breccia,plagioclase,plagioclase
+cblr257,61016,plagioclase,"61016,546 chip",anorthosite,breccia,soil_mare,soil_highland,soil_highland,breccia,breccia,soil_highland,breccia,soil_highland,pyroxene
+cbls08,60019,breccia,"60019,215 Clast B",breccia,breccia,olivine,soil_mare,pyroxene,breccia,breccia,breccia,pyroxene,breccia,plagioclase
+cbls100,60501,soil_highland,"60501,120",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cbls101,62231,soil_highland,"62231,42",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cbls102,63501,soil_highland,"63501,148",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cbls103,66041,soil_highland,"66041,128",soil_highland,breccia,soil_highland,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cbls104,67601,soil_highland,"67601,87",soil_highland,plagioclase,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cbls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cbls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cbls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,breccia,glass,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cbls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare
+cbls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cbls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,soil_mare
+cbls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_mare,glass,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cbls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,glass,glass,breccia,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cbls17,60019,breccia,"60019,9004,84 breccia powder 20-45 um",breccia,olivine,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+cbls19,76535,olivine,"76535,48",troctolite,olivine,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,breccia,plagioclase,plagioclase
+cbls24,-35,plagioclase,"76266,75 thin section Spot B: Shocked plag area",anorthosite,plagioclase,soil_highland,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+cbls63,64801,soil_highland,"64801,124 20-45 um",soil_highland,olivine,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cbls64,67701,soil_highland,"67701,186 20-45 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cbls66,64801,soil_highland,"64801,116 Fractions",soil_highland,soil,glass,soil_mare,pyroxene,breccia,soil_highland,glass,breccia,pyroxene,pyroxene
+cbls67,67701,soil_highland,"67701,181 500-1000 um",soil_highland,pyroxene,breccia,breccia,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,plagioclase
+cbls68,67461,soil_highland,"67461,111 500-1000 um",soil_highland,pyroxene,glass,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,breccia
+cbls87,67729,breccia,"67729,19",breccia,plagioclase,olivine,soil_mare,pyroxene,soil_highland,breccia,breccia,breccia,breccia,breccia
+cbls89,67095,breccia,"67095,108",breccia,olivine,glass,soil_mare,pyroxene,soil_highland,breccia,breccia,soil_highland,soil_highland,breccia
+cbls96,15445,breccia,"15445,261",breccia,spinel,soil_highland,breccia,breccia,soil_highland,breccia,soil_highland,soil_highland,soil_highland,breccia
+cbls97,64455,breccia,"64455,128",breccia,olivine,soil_highland,soil_mare,glass,breccia,breccia,soil_highland,plagioclase,breccia,breccia
+cbls99,72255,breccia,"72255,338",breccia,pyroxene,breccia,breccia,breccia,breccia,breccia,soil_highland,breccia,breccia,breccia
+cblu01,-36,soil_mare,"Lunar 24 soil 24085,10 94-250 um",soil_mare,pyroxene,glass,soil_mare,soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,breccia,breccia
+cblu03,-37,soil_mare,"Luna 16 soil 1637,3 45-94 um",soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia,breccia,soil_mare
+cblu04,-38,breccia,"24143,25",breccia,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cclr02,67627,breccia,"67627,17",breccia,breccia,plagioclase,glass,pyroxene,soil_highland,breccia,pyroxene,breccia,breccia,soil_highland
+cclr03,69935,breccia,"69935,87",breccia,soil,soil_mare,glass,pyroxene,glass,glass,glass,pyroxene,pyroxene,soil_mare
+cclr05,12030,soil_mare,"12030,57",soil_mare,pyroxene,breccia,soil_highland,soil_highland,soil_mare,soil_mare,breccia,breccia,soil_highland,soil_highland
+cclr257,61016,plagioclase,"61016,546 chip",anorthosite,breccia,glass,soil_mare,pyroxene,breccia,breccia,breccia,breccia,breccia,breccia
+ccls08,60019,breccia,"60019,215,2 Matrix area C1",breccia,breccia,soil_mare,soil_highland,soil_highland,breccia,breccia,pyroxene,breccia,soil_highland,soil_highland
+ccls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,breccia,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+ccls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,glass
+ccls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,glass,breccia,soil_mare,soil_highland,glass,soil_mare,soil_mare,breccia
+ccls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare
+ccls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,glass
+ccls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,soil_mare
+ccls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+ccls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,glass,glass,breccia,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+ccls17,60019,breccia,"60019,9004,83 breccia powder 45-75 um",breccia,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+ccls24,76255,plagioclase,"76255,75 thin section Spot C: Vein within shocked plag area",anorthosite,olivine,soil_highland,plagioclase,plagioclase,plagioclase,plagioclase,olivine,breccia,plagioclase,plagioclase
+ccls65,61221,soil_highland,"61221,116 250-500 um",soil_highland,pyroxene,glass,glass,pyroxene,breccia,breccia,breccia,breccia,plagioclase,breccia
+ccls66,64801,soil_highland,"64801,116 Fractions",soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+ccls67,67701,soil_highland,"67701,182 250-500 um",soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+ccls68,67461,soil_highland,"67461,112 250-500 um",soil_highland,pyroxene,soil_highland,glass,glass,breccia,soil_highland,breccia,breccia,breccia,pyroxene
+ccls87,67729,breccia,"67729,19",breccia,breccia,olivine,soil_mare,pyroxene,soil_highland,breccia,breccia,breccia,breccia,soil_highland
+ccls89,67095,breccia,"67095,108",breccia,olivine,soil_highland,soil_mare,pyroxene,breccia,breccia,pyroxene,soil_highland,breccia,breccia
+ccls96,15445,breccia,"15445,261",breccia,breccia,soil_highland,breccia,soil_highland,soil_highland,breccia,soil_highland,breccia,pyroxene,pyroxene
+ccls97,64455,breccia,"64455,128",breccia,pyroxene,breccia,soil_mare,glass,breccia,breccia,pyroxene,glass,breccia,soil_mare
+ccls99,72255,breccia,"72255,338",breccia,pyroxene,breccia,breccia,breccia,breccia,soil_highland,glass,breccia,breccia,soil_highland
+cclu02,-39,soil_highland,"Luna 20 soil 2014,6 94-250 um",soil_highland,pyroxene,breccia,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cclu03,-40,soil_mare,"Luna 16 soil 1637,2 94-250 um",soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+cclu04,-41,breccia,"24143,25",breccia,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,breccia,breccia
+cdlr02,67627,breccia,"67627,17",breccia,breccia,plagioclase,glass,pyroxene,soil_highland,breccia,pyroxene,breccia,breccia,soil_mare
+cdlr03,69935,breccia,"69935,87",breccia,spinel,glass,glass,glass,glass,glass,glass,breccia,glass,glass
+cdlr05,12030,soil_mare,"12030,56",soil_mare,pyroxene,breccia,soil_highland,soil_highland,pyroxene,breccia,breccia,breccia,breccia,pyroxene
+cdlr257,61016,plagioclase,"61016,546 chip",anorthosite,olivine,glass,plagioclase,plagioclase,breccia,breccia,plagioclase,breccia,plagioclase,plagioclase
+cdls08,60019,plagioclase,"60019,215 Clast D",anorthosite,pyroxene,breccia,soil_highland,breccia,breccia,breccia,pyroxene,pyroxene,breccia,breccia
+cdls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,breccia,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cdls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cdls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,glass,breccia,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,breccia
+cdls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,breccia,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cdls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cdls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,breccia
+cdls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_highland,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cdls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,glass,glass,breccia,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland
+cdls17,60019,breccia,"60019,9004,82 breccia powder75-250 um",breccia,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cdls24,76255,plagioclase,"76255,75 thin section Spot D: Clast in a pristine section",anorthosite,olivine,glass,plagioclase,plagioclase,plagioclase,plagioclase,olivine,plagioclase,plagioclase,plagioclase
+cdls49,10084,breccia,"10084,1780 45-250 um",breccia_powder,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,breccia,soil_mare
+cdls64,67701,soil_highland,"67701,184 90-150 um",soil_highland,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cdls65,61221,soil_highland,"61221,117 150-250 um",soil_highland,pyroxene,breccia,soil_highland,soil_highland,breccia,breccia,breccia,breccia,breccia,breccia
+cdls66,64801,soil_highland,"64801,116 Fractions",soil_highland,olivine,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cdls67,67701,soil_highland,"67701,183 150-250 um",soil_highland,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cdls68,67461,soil_highland,"67461,113 150-250 um",soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,soil_highland,breccia
+cdls87,67729,breccia,"67729,19",breccia,soil,olivine,soil_mare,soil_mare,soil_mare,breccia,breccia,breccia,soil_mare,glass
+cdls89,67095,breccia,"67095,108",breccia,olivine,soil_highland,soil_mare,pyroxene,breccia,breccia,pyroxene,soil_highland,breccia,breccia
+cdls96,15445,breccia,"15445,261",breccia,breccia,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia,soil_highland,soil_mare
+cdls97,64455,breccia,"64455,128",breccia,breccia,breccia,soil_mare,pyroxene,breccia,breccia,pyroxene,glass,glass,glass
+cdls99,72255,breccia,"72255,338",breccia,pyroxene,breccia,breccia,soil_highland,breccia,breccia,glass,breccia,breccia,pyroxene
+cdlu01,-42,soil_mare,"Lunar 24 soil 24085,12 <45 um (wet-sieved)",soil_mare,olivine,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland
+cdlu04,-43,breccia,"24143,25",breccia,pyroxene,glass,glass,breccia,breccia,soil_mare,pyroxene,soil_mare,soil_mare,soil_mare
+celr02,67627,breccia,"67627,17",breccia,plagioclase,plagioclase,glass,pyroxene,soil_highland,breccia,breccia,breccia,breccia,breccia
+celr03,69935,breccia,"69935,87",breccia,breccia,soil_highland,glass,plagioclase,soil_highland,breccia,pyroxene,pyroxene,soil_highland,soil_highland
+celr05,12030,soil_mare,"12030,55",soil_mare,pyroxene,breccia,soil_highland,soil_highland,pyroxene,soil_mare,soil_mare,breccia,breccia,pyroxene
+cels140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cels141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cels142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,glass,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cels143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+cels15,60019,breccia,"60019,215 Frag E",breccia,pyroxene,soil_highland,soil_highland,breccia,breccia,breccia,breccia,breccia,breccia,breccia
+cels151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cels158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,soil_mare
+cels159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cels161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,breccia
+cels17,60019,breccia,"60019,9004 breccia powder >250 um",breccia,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,breccia,soil_highland,soil_highland,breccia
+cels24,76255,breccia,"76255,75 thin section Spot E in the breccia matrix",breccia,pyroxene,breccia,olivine,olivine,plagioclase,breccia,olivine,olivine,olivine,olivine
+cels65,61221,soil_highland,"61221,118 90-150 um",soil_highland,pyroxene,breccia,soil_highland,soil_highland,breccia,soil_highland,breccia,breccia,breccia,breccia
+cels66,64801,soil_highland,"64801,116 Fractions",soil_highland,breccia,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,pyroxene
+cels68,67461,soil_highland,"67461,114 90-150 um",soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,soil_highland,breccia
+cels87,67729,breccia,"67729,19",breccia,plagioclase,olivine,soil_mare,pyroxene,soil_highland,breccia,breccia,breccia,breccia,breccia
+cels89,67095,breccia,"67095,108",breccia,breccia,glass,soil_mare,pyroxene,breccia,breccia,plagioclase,breccia,breccia,breccia
+cels96,15445,breccia,"15445,261",breccia,plagioclase,soil_highland,soil_highland,pyroxene,breccia,breccia,breccia,breccia,soil_highland,breccia
+cels97,64455,breccia,"64455,128",breccia,breccia,olivine,soil_mare,pyroxene,breccia,breccia,plagioclase,pyroxene,breccia,breccia
+cels99,72255,breccia,"72255,338",breccia,pyroxene,breccia,breccia,breccia,soil_highland,soil_highland,olivine,breccia,soil_highland,soil_highland
+celu01,-44,soil_mare,"Lunar 24 soil 24085,24 bulk",soil_mare,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+celu02,-45,soil_highland,"Luna 20 soil 2014,5 250-1000 um",soil_highland,pyroxene,glass,glass,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cffl49,10084,breccia,"10084,1780 25-45 um",breccia_powder,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cfls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cfls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cfls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,glass,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cfls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cfls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+cfls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,soil_mare
+cfls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cfls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+cfls24,76255,breccia,"76255,75 thin section Spot F in the breccia matrix",breccia,olivine,soil_highland,olivine,olivine,plagioclase,soil_highland,olivine,soil_highland,soil_highland,plagioclase
+cfls49,10084,breccia,"10084,1780 25-45 um",breccia_powder,breccia,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cfls65,61221,soil_highland,"61221,119 45-90 um",soil_highland,pyroxene,breccia,breccia,soil_highland,breccia,breccia,breccia,breccia,breccia,breccia
+cfls66,64801,soil_highland,"64801,116 Fractions",soil_highland,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cfls67,67701,soil_highland,"67701,185 45-90 um",soil_highland,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,pyroxene
+cfls68,67461,soil_highland,"67461,115 45-90 um",soil_highland,pyroxene,breccia,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia,breccia
+cflu01,-46,soil_mare,"Lunar 24 soil 24085,9 250-1000 um",soil_mare,pyroxene,glass,soil_mare,breccia,breccia,breccia,pyroxene,breccia,breccia,pyroxene
+cflu02,-47,soil_highland,Luna 20 soil 2014 agglutinate-rich separate,soil_highland,soil,glass,soil_mare,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cg2l15,60019,breccia,"60019,215 Clast G2",breccia,pyroxene,breccia,plagioclase,plagioclase,breccia,breccia,breccia,breccia,breccia,pyroxene
+cg3l15,60019,breccia,"60019,215 Clast G3",breccia,pyroxene,breccia,plagioclase,plagioclase,pyroxene,breccia,breccia,breccia,breccia,pyroxene
+cg4l15,60019,breccia,"60019,215 Clast G4",breccia,pyroxene,breccia,soil_highland,breccia,breccia,breccia,pyroxene,breccia,breccia,breccia
+cg5l15,60019,breccia,"60019,215 Clast G5",breccia,breccia,breccia,soil_mare,breccia,breccia,breccia,breccia,breccia,breccia,pyroxene
+cg6l15,60019,breccia,"60019,215 Clast G6",breccia,breccia,soil_highland,plagioclase,olivine,plagioclase,breccia,soil_highland,plagioclase,plagioclase,plagioclase
+cgls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cgls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cgls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cgls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+cgls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cgls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,soil_mare
+cgls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cgls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,breccia
+cgls24,76255,breccia,"76255,75 thin section Spot G",breccia,breccia,soil_highland,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,olivine
+cgls25,67455,plagioclase,"67455,106",plagioclase_separate,spinel,plagioclase,olivine,soil_highland,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+cgls26,60025,plagioclase,"60025,125",anorthosite,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+cgls27,15415,plagioclase,"15415,15",anorthosite,plagioclase,glass,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,olivine
+cgls49,10084,breccia,"10084,1780 45-75 um",breccia_powder,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,breccia,soil_mare
+cgls66,64801,soil_highland,"64801,116 Fractions",soil_highland,olivine,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cgls67,67701,soil_highland,"67701,186 20-45 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cglu02,-48,soil_highland,Luna 20 soil 2014 agglutinate-free separate,soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,soil_highland,soil_highland
+chls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+chls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare
+chls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+chls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+chls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+chls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,breccia
+chls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+chls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,breccia
+chls24,76255,breccia,"76255,75 thin section Spot H",breccia,olivine,soil_highland,olivine,soil_highland,plagioclase,plagioclase,olivine,olivine,olivine,olivine
+chls49,10084,breccia,"10084,1780 75-125 um",breccia_powder,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,breccia,soil_mare
+chls66,64801,soil_highland,"64801,116 Fractions",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+chls67,67701,soil_highland,"67701,199 <20 um",soil_highland,plagioclase,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+chls68,67461,soil_highland,"67461,123 <20 um",soil_highland,plagioclase,soil_highland,glass,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cils140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,glass,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cils141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare
+cils142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cils143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+cils151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cils158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,pyroxene,soil_highland,glass,soil_mare,soil_mare,soil_mare
+cils159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cils161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+cils24,76255,breccia,"76255,75 thin section Spot I",breccia,breccia,soil_highland,olivine,olivine,plagioclase,soil_highland,olivine,soil_highland,soil_highland,plagioclase
+cils49,10084,breccia,"10084,1780 125-250 um",breccia_powder,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,breccia,breccia,breccia
+cils65,61221,soil_highland,"61221,127 10-20 um",soil_highland,olivine,soil_highland,breccia,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cils66,64801,soil_highland,"64801,116 Fractions",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cils67,67701,soil_highland,"67701,200 10-20 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cjls13,72415,olivine,"72415,58",dunite,olivine,olivine,plagioclase,plagioclase,plagioclase,olivine,olivine,plagioclase,plagioclase,plagioclase
+cjls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,breccia,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cjls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare
+cjls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cjls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+cjls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare
+cjls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,soil_mare
+cjls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cjls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,breccia
+cjls49,10084,breccia,"10084,1780 <25 um (wet-sieved)",breccia_powder,pyroxene,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cjls65,61221,soil_highland,"61221,128 <10 um",soil_highland,plagioclase,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,pyroxene,breccia,breccia
+cjls66,64801,soil_highland,"64801,116 Fractions",soil_highland,breccia,soil_highland,soil_mare,breccia,glass,breccia,breccia,soil_highland,soil_mare,soil_highland
+cjls67,67701,soil_highland,"67701,202 <10 um",soil_highland,plagioclase,soil_highland,soil_highland,breccia,glass,breccia,breccia,soil_highland,soil_highland,breccia
+ckls13,72415,olivine,"72415,58",dunite,breccia,breccia,olivine,olivine,breccia,soil_highland,breccia,breccia,plagioclase,plagioclase
+ckls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,breccia,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+ckls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+ckls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+ckls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,breccia,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cl15g2,60019,breccia,"60019,215 Clast G2",breccia,pyroxene,breccia,plagioclase,plagioclase,breccia,breccia,breccia,breccia,breccia,pyroxene
+cl15g5,60019,breccia,"60019,215 Clast G5",breccia,soil,breccia,soil_mare,breccia,soil_highland,breccia,pyroxene,pyroxene,pyroxene,breccia
+cl15g6,60019,breccia,"60019,215 Clast G6",breccia,breccia,soil_highland,plagioclase,olivine,plagioclase,breccia,soil_highland,plagioclase,plagioclase,plagioclase
+cl15p2,60019,breccia,"60019,215,37",breccia,olivine,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+clls08,60019,breccia,"60019,215 E2",breccia,soil,soil_mare,soil_highland,soil_highland,breccia,soil_highland,breccia,breccia,soil_highland,breccia
+clls13,72415,olivine,"72415,58",dunite,olivine,olivine,olivine,olivine,plagioclase,soil_highland,olivine,plagioclase,plagioclase,plagioclase
+cls30a,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+cls30b,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30c,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30d,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30e,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_mare,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30f,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30h,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30i,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30u,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30v,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30w,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30x,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30y,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls30z,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cls49d,10084,breccia,"10084,1780 45-250 um",breccia_powder,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,breccia,soil_mare
+cls49f,10084,breccia,"10084,1780 25-45 um",breccia_powder,breccia,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cls65j,61221,soil_highland,"61221,128 <10 um",soil_highland,plagioclase,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,pyroxene,soil_highland,breccia
+cls66j,64801,soil_highland,"64801,116 Fractions",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland
+cls66z,64801,soil_highland,"64801,116 Fractions",soil_highland,plagioclase,plagioclase,soil_mare,breccia,glass,glass,glass,olivine,soil_mare,soil_highland
+cls8mp,60019,breccia,"60019,215 Matrix Pwd",breccia,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cls8mq,60019,breccia,"60019,215 Matrix Pwd",breccia,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+clu03a,-49,soil_mare,"Luna 16 soil 1637,4 <45 um",soil_mare,breccia,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+clu03e,-50,soil_mare,"Luna 16 soil 1637,16 bulk",soil_mare,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+clu04a,-51,breccia,"24143,25",breccia,olivine,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia,breccia
+cm7l15,60019,breccia,"60019,215 W2 Matrix",breccia,soil,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+cmls13,72415,olivine,"72415,58",dunite,olivine,olivine,plagioclase,plagioclase,plagioclase,plagioclase,olivine,olivine,plagioclase,plagioclase
+cmls18,73217,breccia,"73217,78",breccia,pyroxene,breccia,glass,glass,breccia,breccia,breccia,breccia,breccia,breccia
+cmls28,76015,breccia,"76015,191",breccia,pyroxene,breccia,olivine,breccia,olivine,breccia,breccia,breccia,breccia,breccia
+cmls29,73155,breccia,"73155,53",breccia,pyroxene,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia
+cmls35,77075,pyroxene,"77075,141",norite,breccia,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,breccia,soil_highland,soil_highland
+cmls39,72435,breccia,"72435,77",breccia,pyroxene,breccia,soil_highland,breccia,soil_highland,breccia,breccia,breccia,breccia,breccia
+cmls49,10084,breccia,"10084,1780 45-75 um (wet-sieved)",breccia_powder,pyroxene,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,breccia,soil_mare
+cmls77,76215,breccia,"76215,113",breccia,pyroxene,breccia,plagioclase,breccia,olivine,breccia,breccia,breccia,breccia,breccia
+cmls79,76295,breccia,"76295,123",breccia,pyroxene,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia,breccia
+cmls88,12032,glass,"12032,354",glass,soil,soil_mare,soil_mare,glass,breccia,breccia,glass,glass,breccia,breccia
+cnls13,72415,olivine,"72415,58",dunite,breccia,breccia,olivine,olivine,plagioclase,breccia,breccia,breccia,plagioclase,plagioclase
+cols13,72415,olivine,"72415,58",dunite,olivine,olivine,plagioclase,plagioclase,plagioclase,plagioclase,olivine,breccia,plagioclase,plagioclase
+cols49,10084,breccia,"10084,1780 <25 um (45-75 um wet-sieved, ground to <25 um)",breccia_powder,olivine,soil_mare,glass,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cqls65,61221,soil_highland,"61221,115 500-1000 um with plagioclase grain at center",soil_highland,olivine,soil_highland,glass,plagioclase,breccia,breccia,plagioclase,breccia,plagioclase,plagioclase
+csls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,olivine,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+csls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,soil_mare
+csls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+csls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,breccia
+csls65,61221,soil_highland,"61221,128 <10 um",soil_highland,breccia,soil_highland,soil_highland,soil_highland,glass,breccia,breccia,breccia,soil_highland,breccia
+cvls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,breccia,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cvls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cvls145,67461,soil_highland,67461 bulk 125-250 um,soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,pyroxene
+cvls146,14259,soil_highland,14259 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare
+cvls149,79221,soil_mare,79221 bulk 125-250 um,soil_mare,pyroxene,soil_mare,soil_mare,breccia,soil_mare,soil_mare,soil_mare,soil_mare,breccia,soil_mare
+cvls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cvls152,79221,soil_mare,79221 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_mare,breccia,glass,soil_mare,pyroxene,soil_mare,soil_highland,soil_mare,soil_highland,soil_highland,breccia
+cvls153,67461,soil_highland,67461 agglutinates 125-250 um (magnetically-separated),soil_highland,olivine,glass,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+cvls156,67461,soil_highland,67461 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,pyroxene
+cvls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+cvls160,14259,soil_highland,14259 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cvls30,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+cvls31,10084,breccia,"10084,255",breccia_powder,breccia,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cvls32,12070,soil_mare,"12070,853",soil_mare,pyroxene,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+cvls33,14259,soil_highland,"14259,15",soil_highland,soil,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare
+cwls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+cwls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,glass,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+cwls90,67936,pyroxene,"67936,29",basalt,breccia,soil_highland,glass,plagioclase,breccia,breccia,breccia,breccia,breccia,plagioclase
+cxls28,76015,breccia,"76015,191",breccia,pyroxene,breccia,olivine,breccia,olivine,breccia,breccia,breccia,breccia,breccia
+cyls28,76015,breccia,"76015,191",breccia,pyroxene,breccia,olivine,breccia,olivine,breccia,breccia,breccia,breccia,breccia
+cyls30,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+czls28,76015,breccia,"76015,191",breccia,pyroxene,breccia,olivine,breccia,olivine,breccia,breccia,breccia,breccia,breccia
+czls30,62231,soil_highland,"62231,14",soil_highland,breccia,soil_highland,soil_mare,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_highland
+glue13,72415,olivine,"72415,58",dunite,spinel,plagioclase,olivine,olivine,plagioclase,plagioclase,plagioclase,breccia,plagioclase,plagioclase
+k1ls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,breccia,glass,pyroxene,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+k1ls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+k1ls144,61141,soil_highland,61141 bulk 125-250 um,soil_highland,breccia,soil_highland,glass,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+k1ls145,67461,soil_highland,67461 bulk 125-250 um,soil_highland,pyroxene,breccia,glass,soil_highland,breccia,soil_highland,breccia,soil_highland,breccia,breccia
+k1ls146,14259,soil_highland,14259 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+k1ls147,14259,soil_highland,14259 agglutinates 125-250 um (hand-picked),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+k1ls148,62231,soil_highland,62231.52 low agglutinates remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_mare,glass,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+k1ls149,79221,soil_mare,79221 bulk 125-250 um,soil_mare,pyroxene,soil_mare,soil_mare,pyroxene,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+kals140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kals141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+kals142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,glass,pyroxene,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_highland
+kals143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kals151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+kals158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,pyroxene,soil_mare,soil_mare
+kals159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kals161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,breccia
+kbls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kbls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+kbls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,soil_mare,glass,pyroxene,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+kbls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kbls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+kbls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,pyroxene,soil_mare,soil_mare
+kbls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_mare,glass,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kbls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+kcls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,breccia,soil_mare,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+kcls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kcls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,soil_mare,glass,breccia,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,breccia
+kcls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+kcls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kcls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,pyroxene,pyroxene,pyroxene
+kcls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_mare,glass,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+kcls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+kdls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+kdls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kdls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,soil_mare,glass,breccia,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare,breccia
+kdls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+kdls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+kdls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,pyroxene,pyroxene,breccia
+kdls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_highland,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+kdls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+kels140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kels141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_highland,soil_mare,soil_mare
+kels142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare
+kels143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kels151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,glass,soil_mare,glass,soil_mare,soil_mare,soil_mare
+kels158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,pyroxene,soil_mare,soil_mare
+kels159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kels161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,breccia
+kfls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kfls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kfls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kfls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kfls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_highland,soil_mare,soil_mare
+kfls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,pyroxene,soil_mare,soil_mare
+kfls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kfls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,breccia
+kgls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kgls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_mare,soil_mare
+kgls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kgls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+kgls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,glass,soil_mare,glass,breccia,soil_mare,soil_mare
+kgls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,pyroxene,soil_highland,glass,pyroxene,soil_mare,soil_mare
+kgls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kgls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,glass,soil_highland,soil_mare,breccia
+khls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,glass
+khls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare
+khls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+khls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+khls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,glass,soil_mare,glass,soil_mare,soil_mare,soil_mare
+khls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,soil_mare,soil_mare
+khls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+khls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,breccia
+kils140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_mare,glass,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kils141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,breccia,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,soil_mare
+kils142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kils143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+kils151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kils158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,pyroxene,soil_highland,glass,soil_mare,soil_mare,soil_mare
+kils159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kils161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,breccia
+kjls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,glass
+kjls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kjls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,glass,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kjls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kjls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,glass,soil_mare,glass,breccia,soil_mare,soil_mare
+kjls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,pyroxene,soil_mare,soil_mare,soil_mare
+kjls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+kjls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,breccia
+kkls140,62231,soil_highland,62231.58 bulk 125-250 um,soil_highland,breccia,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+kkls141,62231,soil_highland,62231.52 agglutinates 125-250 um (hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_highland,soil_mare,soil_mare
+kkls142,15041,soil_mare,15041 bulk 125-250 um,soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+kkls143,15041,soil_mare,15041 agglutinates 125-250 um (hand-picked),soil_mare,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+ksls151,62231,soil_highland,62231.58 agglutinates 125-250 um (magnetically-separated and hand-picked),soil_highland,soil,soil_mare,soil_mare,soil_mare,glass,soil_mare,glass,breccia,soil_mare,soil_mare
+ksls158,15041,soil_mare,15041 low-agglutinate remnant 125-250 um,soil_mare,pyroxene,glass,glass,breccia,breccia,soil_highland,glass,soil_mare,pyroxene,soil_mare
+ksls159,62231,soil_highland,62231.58 low-agglutinate remnant 125-250 um,soil_highland,pyroxene,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+ksls161,15041,soil_highland,15041 agglutinates 125-250 um (magnetically-separated),soil_highland,pyroxene,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_highland,soil_highland,soil_mare,breccia
+log,62231,soil_highland,"62231,14",soil_highland,plagioclase,soil_highland,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,breccia,plagioclase,plagioclase
+r1ls16,60019,breccia,"60019,215 Spot R1",breccia,soil,glass,soil_mare,pyroxene,breccia,breccia,breccia,breccia,breccia,breccia
+r2ls16,60019,breccia,"60019,215 Spot R2",breccia,breccia,soil_highland,soil_mare,pyroxene,breccia,breccia,breccia,breccia,pyroxene,breccia
+r3ls16,60019,breccia,"60019,215 Clast R3",breccia,breccia,breccia,soil_mare,pyroxene,breccia,breccia,breccia,breccia,breccia,pyroxene
+rc1ls12,78235,pyroxene,"78235,9002A pyroxene separate",pyroxene_separate,pyroxene,pyroxene,opaque,opaque,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+rsc1ls12,78235,pyroxene,"78235,9002A pyroxene separate",pyroxene_separate,pyroxene,pyroxene,opaque,opaque,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+s10ls8,60019,breccia,"60019,215 E2",breccia,pyroxene,breccia,soil_highland,soil_highland,breccia,breccia,pyroxene,breccia,soil_highland,pyroxene
+s1ls01,15555,pyroxene,"15555,798",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+s1ls03,72415,olivine,"72415,64",dunite,pyroxene,olivine,olivine,olivine,olivine,olivine,plagioclase,pyroxene,olivine,pyroxene
+s1ls04,76535,plagioclase,"76535,93",plagioclase_separate,olivine,olivine,soil_mare,pyroxene,glass,breccia,breccia,breccia,pyroxene,pyroxene
+s1ls05,72415,olivine,"72415,64b clear olivine separate",olivine_separate,pyroxene,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine
+s1ls06,76535,olivine,"76535,94",olivine_separate,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine,olivine
+s1ls09,12063,pyroxene,"12063,199",pyroxene_separate,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+s1ls10,67455,breccia,"67455,63",breccia,pyroxene,breccia,olivine,plagioclase,breccia,soil_highland,breccia,breccia,breccia,soil_highland
+s1ls11,15415,plagioclase,"15415,60",plagioclase_separate,olivine,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase
+s1ls12,78235,pyroxene,"78235,9002A pyroxene separate",pyroxene_separate,pyroxene,pyroxene,opaque,opaque,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+s1ls14,12063,pyroxene,"12063,197",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+s1ls15,60019,breccia,"60019,215 Clast G1",breccia,pyroxene,breccia,soil_highland,breccia,breccia,breccia,breccia,breccia,breccia,pyroxene
+s1ls17,60019,breccia,"60019,215 Chip #8",breccia,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+s2gl15,60019,breccia,"60019,215 Clast G2",breccia,pyroxene,breccia,plagioclase,plagioclase,pyroxene,breccia,breccia,pyroxene,breccia,pyroxene
+s2ls01,15555,pyroxene,"15555,798",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+s2ls03,72415,olivine,"72415,64",dunite,pyroxene,olivine,olivine,olivine,olivine,olivine,plagioclase,pyroxene,olivine,pyroxene
+s2ls12,78235,pyroxene,"78235,9002A pyroxene separate",pyroxene_separate,pyroxene,pyroxene,opaque,opaque,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+s2ls16,60019,breccia,"60019,215 Spot S2",breccia,pyroxene,soil_mare,soil_highland,breccia,breccia,breccia,soil_highland,breccia,soil_highland,soil_highland
+s2ls17,60019,breccia,"60019,215 Chip #8",breccia,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+s31l15,60019,breccia,"60019,215 Clast G5",breccia,spinel,soil_highland,soil_mare,pyroxene,breccia,soil_highland,breccia,breccia,soil_mare,soil_mare
+s32l15,60019,breccia,"60019,215 Clast G5",breccia,breccia,plagioclase,soil_mare,breccia,glass,glass,glass,breccia,breccia,pyroxene
+s3ls08,60019,breccia,"60019,215 E2",breccia,pyroxene,breccia,soil_mare,glass,breccia,breccia,pyroxene,pyroxene,breccia,breccia
+s3ls10,67455,breccia,"67455,63",breccia,pyroxene,breccia,olivine,plagioclase,breccia,soil_highland,breccia,breccia,breccia,soil_highland
+s3ls13,72415,olivine,"72415,58",dunite,plagioclase,olivine,plagioclase,plagioclase,plagioclase,soil_highland,olivine,plagioclase,plagioclase,plagioclase
+s3ls15,60019,breccia,"60019,215 Clast G1",breccia,pyroxene,breccia,plagioclase,olivine,breccia,breccia,breccia,breccia,breccia,olivine
+s3ls16,60019,breccia,"60019,215 Spot S3",breccia,soil,glass,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,pyroxene,pyroxene
+s4ls01,15555,pyroxene,"15555,798",basalt,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+s4ls07,60019,breccia,"60019,214",breccia,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_mare,pyroxene,breccia,soil_highland,breccia
+s5ls07,60019,breccia,"60019,214",breccia,spinel,breccia,opaque,opaque,pyroxene,pyroxene,pyroxene,olivine,pyroxene,breccia
+s5ls08,60019,breccia,"60019,215 Clast B",breccia,breccia,plagioclase,soil_mare,pyroxene,glass,breccia,plagioclase,plagioclase,plagioclase,plagioclase
+s5ls15,60019,breccia,"60019,215 Clast G5",breccia,breccia,soil_highland,soil_mare,pyroxene,breccia,breccia,breccia,breccia,pyroxene,breccia
+s6ls07,60019,breccia,"60019,214",breccia,pyroxene,breccia,soil_highland,soil_highland,breccia,breccia,pyroxene,breccia,soil_highland,soil_highland
+s6ls08,60019,breccia,"60019,215 Light clast on broken small fragment from Slab E2",breccia,pyroxene,breccia,soil_highland,breccia,breccia,breccia,breccia,soil_highland,breccia,breccia
+s7ls08,60019,breccia,"60019,215 E2",breccia,soil,soil_mare,soil_mare,glass,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+s8ls08,60019,breccia,"60019,215 Clast F",breccia,pyroxene,breccia,soil_highland,soil_highland,breccia,breccia,pyroxene,soil_highland,soil_highland,pyroxene
+s9ls08,60019,breccia,"60019,215 W2 Matrix",breccia,breccia,soil_mare,soil_highland,soil_highland,breccia,soil_highland,pyroxene,breccia,soil_highland,opaque
+sa2ls8,60019,breccia,"60019,215 Clast A",breccia,pyroxene,breccia,soil_mare,pyroxene,breccia,breccia,breccia,breccia,breccia,pyroxene
+sals17,60019,breccia,"60019,9004,85 breccia powder <20 um",breccia,olivine,soil_highland,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+sbls17,60019,breccia,"60019,9004,84 breccia powder 20-45 um",breccia,olivine,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_mare
+sc1ls12,78235,pyroxene,"78235,9002A pyroxene separate",pyroxene_separate,pyroxene,pyroxene,opaque,opaque,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene,pyroxene
+sdls08,60019,plagioclase,"60019,215 Clast D",anorthosite,pyroxene,breccia,soil_highland,breccia,breccia,breccia,pyroxene,pyroxene,breccia,breccia
+sels15,60019,breccia,"60019,215 Frag E",breccia,pyroxene,soil_highland,soil_highland,breccia,breccia,breccia,breccia,breccia,breccia,breccia
+selu04,-52,breccia,"24143,25",breccia,pyroxene,breccia,glass,glass,breccia,soil_mare,pyroxene,soil_mare,soil_mare,pyroxene
+sffl49,10084,breccia,"10084,1780 25-45 um",breccia_powder,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+sg1l15,60019,breccia,"60019,215 Clast G1",breccia,pyroxene,breccia,plagioclase,olivine,breccia,breccia,breccia,breccia,breccia,pyroxene
+sg2l15,60019,breccia,"60019,215 Clast G2",breccia,pyroxene,breccia,plagioclase,plagioclase,breccia,breccia,breccia,breccia,breccia,pyroxene
+sg3l15,60019,breccia,"60019,215 Clast G3",breccia,pyroxene,breccia,plagioclase,plagioclase,pyroxene,breccia,breccia,breccia,breccia,pyroxene
+sg4l15,60019,breccia,"60019,215 Clast G4",breccia,pyroxene,breccia,soil_highland,breccia,breccia,breccia,pyroxene,breccia,breccia,breccia
+sg5l15,60019,breccia,"60019,215 Clast G5",breccia,spinel,breccia,soil_mare,breccia,breccia,breccia,breccia,breccia,breccia,soil_mare
+sg6l15,60019,breccia,"60019,215 Clast G6",breccia,breccia,soil_highland,plagioclase,olivine,plagioclase,breccia,plagioclase,plagioclase,plagioclase,plagioclase
+sg7l15,60019,breccia,"60019,215 Clast G7",breccia,breccia,olivine,soil_mare,pyroxene,breccia,breccia,plagioclase,breccia,plagioclase,breccia
+sils49,10084,breccia,"10084,1780 125-250 um",breccia_powder,pyroxene,breccia,glass,soil_highland,soil_mare,soil_mare,soil_mare,breccia,breccia,breccia
+sl15g2,60019,breccia,"60019,215 Clast G2",breccia,pyroxene,breccia,plagioclase,plagioclase,breccia,breccia,breccia,breccia,breccia,pyroxene
+sl15g5,60019,breccia,"60019,215 Clast G5",breccia,soil,breccia,soil_mare,breccia,soil_highland,breccia,pyroxene,pyroxene,pyroxene,breccia
+sl15g6,60019,breccia,"60019,215 Clast G6",breccia,breccia,soil_highland,plagioclase,olivine,plagioclase,breccia,soil_highland,plagioclase,plagioclase,plagioclase
+sl15p1,60019,breccia,"60019,215,312",breccia,soil,glass,soil_mare,breccia,soil_highland,breccia,pyroxene,breccia,soil_mare,soil_mare
+sl15p2,60019,breccia,"60019,215,37",breccia,olivine,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland
+slls08,60019,breccia,"60019,215 E2",breccia,soil,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+sls49f,10084,breccia,"10084,1780 25-45 um",breccia_powder,pyroxene,soil_mare,glass,soil_highland,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare,soil_mare
+sls8mp,60019,breccia,"60019,215 Matrix Pwd",breccia,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+sm4ls8,60019,breccia,"60019,215 E2",breccia,pyroxene,soil_mare,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+sm6l15,60019,breccia,"60019,215 W2 Matrix",breccia,spinel,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,pyroxene
+sm7l15,60019,breccia,"60019,215 W2 Matrix",breccia,soil,soil_mare,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+smpls8,60019,breccia,"60019,215 Matrix Pwd",breccia,soil,soil_highland,soil_highland,soil_highland,breccia,soil_highland,soil_highland,soil_highland,soil_highland,breccia
+spindo,72415,olivine,"72415,58",dunite,spinel,breccia,olivine,plagioclase,glass,glass,glass,breccia,plagioclase,plagioclase
+spinmo,72415,olivine,"72415,58",dunite,spinel,breccia,glass,glass,glass,glass,glass,breccia,breccia,breccia
+sr1l16,60019,breccia,"60019,215 Spot R1",breccia,soil,glass,soil_mare,pyroxene,breccia,breccia,breccia,breccia,breccia,breccia
+sr2l16,60019,breccia,"60019,215 Spot R2",breccia,breccia,soil_highland,soil_mare,pyroxene,breccia,breccia,breccia,breccia,pyroxene,breccia
+sr3l16,60019,breccia,"60019,215 Clast R3",breccia,breccia,breccia,soil_mare,pyroxene,breccia,breccia,breccia,breccia,breccia,pyroxene
+svls30,62231,soil_highland,"62231,14",soil_highland,plagioclase,soil_highland,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,breccia,plagioclase,plagioclase
+svls32,12070,soil_mare,"12070,853",soil_mare,pyroxene,breccia,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase,plagioclase

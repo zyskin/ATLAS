@@ -1,0 +1,52 @@
+{
+  "schema": "m3-feo-ml-v6-optimized-mineral-rules-1.0",
+  "warning": "Spectral-shape type labels; validated only against RELAB metadata labels.",
+  "features": {
+    "mean_refl": "trapezoid mean reflectance 0.75-2.50 um",
+    "b1_depth": "1 - min convex-hull CR in 0.80-1.30 um",
+    "b1_centre_um": "quadratic-refined CR minimum (um)",
+    "b1_width_um": "FWHM of band I trough (um)",
+    "b2_centre_um": "quadratic-refined CR minimum in 1.65-2.45 um",
+    "bar": "band II area / band I area",
+    "lin_rms_rel": "RMS residual of linear fit 0.75-2.5 um / mean reflectance"
+  },
+  "rules_in_order": [
+    "opaque       : mean_refl <= op_max_refl and lin_rms_rel >= op_min_rms and b1_centre >= op_min_centre",
+    "plagioclase  : b1_centre >= pl_min_centre and mean_refl >= pl_min_refl",
+    "olivine      : b1_centre >= ol_min_centre and b1_width >= ol_min_width and BAR <= ol_max_bar",
+    "pyroxene     : b1_depth >= px_min_d1 and BAR >= px_min_bar",
+    "glass        : b1_width >= gl_min_width and b2_centre >= gl_min_c2",
+    "soil_mare    : lin_rms_rel <= so_max_rms and mean_refl <= mare_max_refl",
+    "soil_highland: lin_rms_rel <= so_max_rms",
+    "breccia/mixed: otherwise"
+  ],
+  "thresholds": {
+    "op_max_refl": 0.16054623331236362,
+    "op_min_rms": 0.278583836170201,
+    "op_min_centre": 1.1577344218848,
+    "pl_min_centre": 1.0617631588465692,
+    "pl_min_refl": 0.23870846428715004,
+    "ol_min_centre": 1.0469395769768055,
+    "ol_min_width": 0.34372711334831313,
+    "ol_max_bar": 0.710845526262625,
+    "px_min_d1": 0.39680188597357957,
+    "px_min_bar": 0.5707731872750029,
+    "gl_min_width": 0.3184561009487124,
+    "gl_min_c2": 1.9640292151412693,
+    "so_max_rms": 0.04028743243354993,
+    "mare_max_refl": 0.23192565768327875
+  },
+  "train_weighted_balanced_accuracy": 0.6239442277130043,
+  "typical_feo_wt_percent": {
+    "plagioclase": 0.4,
+    "pyroxene": 18.0,
+    "olivine": 14.0,
+    "opaque": 46.0,
+    "spinel": 10.0,
+    "glass": 19.0,
+    "soil": 10.0,
+    "soil_mare": 16.0,
+    "soil_highland": 5.5,
+    "breccia": 8.0
+  }
+}

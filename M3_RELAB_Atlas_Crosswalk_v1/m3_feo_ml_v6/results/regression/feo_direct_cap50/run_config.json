@@ -1,0 +1,20 @@
+{
+ "target": "feo_direct",
+ "links": [
+  "logit"
+ ],
+ "models": null,
+ "repeats": [
+  0,
+  1,
+  2
+ ],
+ "weighting": "parent",
+ "cap": 50.0,
+ "tag": "cap50",
+ "n_jobs": 4,
+ "no_baselines": false,
+ "target_column": "feo_direct_wt_percent_mean",
+ "n_spectra": 105,
+ "n_parents": 33
+}

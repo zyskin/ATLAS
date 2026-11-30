@@ -59,9 +59,12 @@ def scatter(ax, agg, title, unit, lim, n_total=None, show_legend=True):
     ax.set_ylabel(f"Held-out prediction {unit}", fontsize=9, color=TEXT)
     ax.tick_params(labelsize=8, colors="#666666")
     n_out = int((agg["p"] < 0).sum())
-    if n_out:
-        ax.text(0.97, 0.03, f"{n_out} parent(s) < 0", transform=ax.transAxes, ha="right", fontsize=8,
-                color="#dc3c3d")
+    n_off = int((agg["p"] > lim[1]).sum() + (agg["p"] < lim[0]).sum())
+    msg = [f"{n_out} parent(s) < 0"] if n_out else []
+    if n_off:
+        msg.append(f"{n_off} off-scale (max {agg['p'].max():.0f})")
+    if msg:
+        ax.text(0.97, 0.03, "; ".join(msg), transform=ax.transAxes, ha="right", fontsize=8, color="#dc3c3d")
     if show_legend:
         ax.legend(fontsize=7, frameon=False, loc="upper left")
     return m
@@ -93,7 +96,7 @@ def main():
         agg = parent_frame(d, ycol)
         if agg.empty:
             continue
-        fig, ax = plt.subplots(figsize=(4.6, 4.8), dpi=150)
+        fig, ax = plt.subplots(figsize=(4.6, 4.8), dpi=100)
         lim = tuple(a.clip_view) if a.clip_view else limits([agg], ycol)
         scatter(ax, agg, f"{meth} [{link}]", unit, lim, n_total)
         fig.tight_layout(); fig.savefig(out / f"{meth}__{link}.png"); plt.close(fig)

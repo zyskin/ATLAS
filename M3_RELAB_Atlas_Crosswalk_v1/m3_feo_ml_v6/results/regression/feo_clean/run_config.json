@@ -1,0 +1,20 @@
+{
+ "target": "feo_clean",
+ "links": [
+  "logit"
+ ],
+ "models": null,
+ "repeats": [
+  0,
+  1,
+  2
+ ],
+ "weighting": "parent",
+ "cap": 100.0,
+ "tag": "",
+ "n_jobs": 4,
+ "no_baselines": false,
+ "target_column": "feo_clean",
+ "n_spectra": 495,
+ "n_parents": 107
+}

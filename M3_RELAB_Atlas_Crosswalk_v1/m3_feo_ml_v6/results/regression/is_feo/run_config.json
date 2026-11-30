@@ -1,0 +1,21 @@
+{
+ "target": "is_feo",
+ "links": [
+  "logit",
+  "log"
+ ],
+ "models": null,
+ "repeats": [
+  0,
+  1,
+  2
+ ],
+ "weighting": "parent",
+ "cap": 150.0,
+ "tag": "",
+ "n_jobs": 4,
+ "no_baselines": false,
+ "target_column": "is_feo_mean",
+ "n_spectra": 113,
+ "n_parents": 29
+}

@@ -1,0 +1,22 @@
+|--- R2000_R1500 <= 1.488
+|   |--- lucey_omat <= 0.482
+|   |   |--- uv_logslope <= 1.827
+|   |   |   |--- b1_centre_um <= 0.962
+|   |   |   |   |--- class: soil_highland
+|   |   |   |--- b1_centre_um >  0.962
+|   |   |   |   |--- class: soil_mare
+|   |   |--- uv_logslope >  1.827
+|   |   |   |--- class: glass
+|   |--- lucey_omat >  0.482
+|   |   |--- bar <= 0.324
+|   |   |   |--- D2_line <= 0.001
+|   |   |   |   |--- class: plagioclase
+|   |   |   |--- D2_line >  0.001
+|   |   |   |   |--- class: olivine
+|   |   |--- bar >  0.324
+|   |   |   |--- kumar_theta <= 1.078
+|   |   |   |   |--- class: plagioclase
+|   |   |   |--- kumar_theta >  1.078
+|   |   |   |   |--- class: pyroxene
+|--- R2000_R1500 >  1.488
+|   |--- class: opaque

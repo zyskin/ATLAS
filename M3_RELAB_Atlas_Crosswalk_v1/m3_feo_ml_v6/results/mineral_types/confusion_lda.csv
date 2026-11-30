@@ -1,0 +1,9 @@
+,plagioclase,pyroxene,olivine,opaque,glass,soil_mare,soil_highland,breccia
+plagioclase,61,0,1,0,1,0,3,12
+pyroxene,0,57,0,0,1,4,12,15
+olivine,5,0,17,0,2,0,6,3
+opaque,0,0,0,4,0,0,0,0
+glass,0,0,0,0,1,5,3,7
+soil_mare,1,0,0,0,3,111,90,3
+soil_highland,2,0,0,0,2,43,299,15
+breccia,4,2,0,0,5,32,43,147
