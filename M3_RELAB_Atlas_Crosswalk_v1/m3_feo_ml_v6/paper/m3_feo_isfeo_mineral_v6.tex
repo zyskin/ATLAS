@@ -8,8 +8,8 @@
 \newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 
 \title{Physically bounded machine-learning estimates of lunar FeO, optical maturity
-($I_s$/FeO) and mineralogical type from Moon Mineralogy Mapper band-basis spectra:\\
-methods and Apollo-sample validation\\[4pt]\large First draft (Apollo laboratory part; orbital M$^3$ application to be added)}
+($I_s$/FeO) and mineralogical type for Moon Mineralogy Mapper spectra,
+trained and validated on RELAB Apollo samples\\[4pt]\large First draft v2 (RELAB laboratory part; orbital M$^3$ results to be added)}
 \author{\todo{authors}}
 \date{\todo{date}}
 
@@ -17,48 +17,46 @@ methods and Apollo-sample validation\\[4pt]\large First draft (Apollo laboratory
 \maketitle
 
 \begin{abstract}
-We develop and validate, on returned Apollo samples, three families of spectral estimators intended
-for Chandrayaan-1 Moon Mineralogy Mapper (M$^3$) reflectance: (i) FeO abundance, (ii) the
-ferromagnetic-resonance maturity index $\IsFeO$, and (iii) mineralogical type. Laboratory RELAB
-spectra of 107 Apollo parent samples are forward-modelled through the official M$^3$ global-mode
-band responses. Each regression output is made physically admissible by construction through a
-link function: FeO is predicted as $U\sigma(z)$ with $U=50$ wt.\% and $\IsFeO$ as $150\,\sigma(z)$,
-so no prediction can be negative or exceed a plausible ceiling, and no clipping is applied. We compare 21
-regression families on identical nested, Apollo-parent-grouped cross-validation folds with the
-published Lucey and Kumar FeO algorithms and with optical-maturity (OMAT) calibrations. A bounded
-RBF support-vector regressor attains a parent-level FeO mean absolute error (MAE) of
-$1.99\pm0.13$ wt.\% ($R^2=0.76$). On the parents where the Kumar power law is defined it reduces
-error from 2.63 to 1.77 wt.\% (paired bootstrap difference $-0.86$, 95\% CI $[-1.22,-0.51]$). Bounded
-$\IsFeO$ regression reaches MAE $8.9$ (index units) against $19.5$ for recalibrated OMAT and $22.9$ for
-the null predictor. A deliberately harsh external test on 64 Adams laboratory spectra shows that
-under a change of laboratory the ML advantage for FeO vanishes (all methods, Kumar included, share a
-$\approx-2.4$ wt.\% bias). The small-sample $\IsFeO$ models also transfer poorly unless the training
-set is enlarged. Finally, an interpretable rule list on broad band-shape descriptors (band centres,
-widths, depths, areas, a linear continuum fit and mean reflectance), with thresholds optimized inside
-cross-validation, raises balanced type accuracy from 0.20 for earlier hand-set rules to 0.56. A random
-forest on the same descriptors reaches 0.67. Assigning textbook FeO values to the predicted types already
-gives FeO MAE 2.5 wt.\%, competitive with the empirical Lucey/Kumar algorithms.
+We develop and validate, on RELAB laboratory spectra of returned Apollo samples, three families of
+spectral estimators intended for Chandrayaan-1 Moon Mineralogy Mapper (M$^3$) reflectance: (i) FeO
+abundance, (ii) the ferromagnetic-resonance maturity index $\IsFeO$, and (iii) mineralogical type.
+Spectra of 107 Apollo parent samples are forward-modelled through the official M$^3$ global-mode band
+responses. Each regression output is physically admissible by construction: FeO is predicted as
+$U\sigma(z)$ with $U=50$ wt.\% and $\IsFeO$ as $150\,\sigma(z)$, so no prediction can be negative or
+exceed a plausible ceiling, and nothing is clipped. Twenty-one regression families are compared with the
+published and recalibrated Lucey and Kumar algorithms on identical nested, Apollo-parent-grouped
+cross-validation folds. A bounded RBF support-vector regressor reaches a parent-level FeO mean absolute
+error (MAE) of $1.99\pm0.13$ wt.\% ($R^2=0.76$). On the parents where Kumar's power law is defined, it
+reduces error from 2.63 to 1.77 wt.\% (paired difference $-0.86$, 95\% CI $[-1.22,-0.51]$). The
+advantage holds on the 33 parents with specimen-direct chemistry (2.71 vs 3.50) and when the two
+shortest M$^3$ bands, which are not usable in orbital data, are removed (2.03). Bounded $\IsFeO$
+regression reaches MAE 8.9 against 19.5 for recalibrated OMAT and 22.9 for the null predictor.
+An interpretable rule list on broad band-shape descriptors (band centres, widths, depths, areas, a
+linear continuum fit and mean reflectance), with thresholds optimized inside cross-validation, raises
+balanced type accuracy from 0.20 for earlier hand-set rules to 0.56; a random forest on the same
+descriptors reaches 0.67. Typical FeO assigned to the predicted types gives MAE 2.5 wt.\%,
+competitive with Lucey/Kumar. An end-to-end M$^3$ processing chain (Stage-1 extraction, noise screening,
+model application, domain flags) is described and verified on a synthetic M$^3$-format cube; orbital
+results are pending.
 \end{abstract}
 
 \section{Introduction}
 Iron abundance and optical maturity are first-order observables of lunar regolith. The classic
 spectral approach \citep{lucey2000feo,lucey2000omat} uses two reflectances, $R_{750}$ and
-$R_{950}/R_{750}$. In this ``Lucey plane'' FeO is a linear function of an angle about an empirically chosen
-origin, and optical maturity (OMAT) is the distance from that origin. Kumar et al.\ adapted the
-construction to M$^3$ with three-band averages and a power law \citep{kumar_m3}. These algorithms
-are simple and physically motivated, but (a) the angular formulas are linear in an unbounded
-variable and therefore return negative FeO, or values far above any lunar material, outside their
-calibration domain; (b) they discard most of the 0.46--2.5\,\textmu m spectrum; and (c) OMAT is only
-an ordinal proxy for the ferromagnetic-resonance index $\IsFeO$ \citep{morris1978}, which is the
-quantity measured on returned samples.
+$R_{950}/R_{750}$. In this ``Lucey plane'' FeO is a linear function of an angle about an empirically
+chosen origin, and optical maturity (OMAT) is the distance from that origin. Kumar et al.\ adapted the
+construction to M$^3$ with three-band averages and a power law \citep{kumar_m3}. These algorithms are
+simple and physically motivated, but (a) the angular formulas are linear in an unbounded variable and
+return negative FeO, or values far above any lunar material, outside their calibration domain; (b)
+they discard most of the 0.46--2.5\,\textmu m spectrum; and (c) OMAT is only an ordinal proxy for
+$\IsFeO$ \citep{morris1978}, the quantity measured on returned samples.
 
-We revisit these problems using returned Apollo samples. Earlier iterations of this project
-(v2--v5) assembled spectrum--chemistry pairs, showed that ensembles of trees reach $\approx2.3$ wt.\%
-FeO error, and introduced bounded FeO links. Here we (1) broaden the model set to 21 families on a
-fixed, reproducible validation protocol; (2) quantify the effect of the bounding link; (3) build
-$\IsFeO$ models and a fair OMAT baseline; (4) test transfer to an independent laboratory data set;
-and (5) predict mineralogical type from broad spectral-curve characteristics and turn type into an FeO
-estimate.
+We revisit these problems with RELAB spectra of returned Apollo samples. Earlier iterations of this
+project (v2--v5) assembled spectrum--chemistry pairs, showed that tree ensembles reach $\approx2.3$ wt.\%
+FeO error, and introduced bounded FeO links. Here we (1) broaden the model set to 21 families on a fixed,
+reproducible validation protocol; (2) quantify the effect of the bounding link; (3) build $\IsFeO$ models
+and a fair OMAT baseline; (4) predict mineralogical type from broad spectral-curve characteristics and turn
+type into an FeO estimate; and (5) prepare and test the chain that applies these models to M$^3$ cubes.
 
 \section{Data}
 \subsection{RELAB Apollo spectra on the M$^3$ band basis}
@@ -68,35 +66,28 @@ integrated against the official M$^3$ global-mode band responses (file \texttt{M
 R_b=\frac{\sum_\lambda B_b(\lambda)R(\lambda)}{\sum_\lambda B_b(\lambda)},\qquad b=1,\dots,74,
 \end{equation}
 giving 74 bands from 461 to 2537 nm. The spectrum--chemistry table contains 524 spectra. FeO is
-available for 523 spectra from 107 Apollo parent samples. 105 spectra (33 parents) have chemistry
-explicitly associated with the RELAB specimen ("direct"); the rest inherit parent-level values.
-$\IsFeO$ is available for 113 spectra from 29 parents.
+available for 523 spectra of 107 Apollo parent samples; 105 spectra (33 parents) have chemistry
+explicitly associated with the RELAB specimen (``direct''), the rest inherit parent-level values.
+$\IsFeO$ is available for 113 spectra of 29 parents.
 
 \paragraph{Target correction.} 28 spectra of mineral separates (plagioclase, pyroxene and ilmenite
-separates) carry the bulk FeO of their parent rock, e.g.\ 20.1 wt.\% for a plagioclase separate. These targets are
-physically wrong. We report the original combined target for comparability and a cleaned target
-(\texttt{feo\_clean}, 495 spectra, 107 parents) that omits them.
-
-\subsection{Adams spectra (external laboratory test)}
-95 Adams (Brown/RELAB LS-JBA) spectra are mapped to 64 Apollo/Luna samples via exact
-specimen--measurement pairs \citep{bhatt2012}. 93 spectra cover 0.35--2.51\,\textmu m and were convolved
-to the same 74 bands. Literature FeO (3.0--21.1 wt.\%) and $\IsFeO$ (2.8--92) from \citet{bhatt2012}
-serve only as external truth. They are never merged into the RELAB training table, except in one
-explicitly labelled augmentation experiment for $\IsFeO$.
+separates) carry the bulk FeO of their parent rock, e.g.\ 20.1 wt.\% for a plagioclase separate. These
+targets are physically wrong. We report the original combined target for comparability, and a cleaned
+target (\texttt{feo\_clean}, 495 spectra, 107 parents) that omits them.
 
 \subsection{Mineral-type reference labels}
 For mineral typing we use all 1022 RELAB Apollo spectra with full 0.50--2.50\,\textmu m coverage.
-Labels are derived only from metadata (RELAB material type, specimen name and description, Atlas
-lithology), never from the spectrum, into eight types: plagioclase (separates, anorthosites), pyroxene
-(separates, norite, mare basalt), olivine (separates, dunite, troctolite), opaque (ilmenite separates),
-glass (volcanic and impact glass), mare soil, highland soil, and breccia/mixed. No spinel spectra
-qualified. Counts and parent numbers are given in Table~\ref{tab:types}.
+Labels come only from metadata (RELAB material type, specimen name and description, Atlas lithology),
+never from the spectrum, in eight types: plagioclase (separates, anorthosites), pyroxene (separates,
+norite, mare basalt), olivine (separates, dunite, troctolite), opaque (ilmenite separates), glass
+(volcanic and impact glass), mare soil, highland soil, and breccia/mixed. No spinel spectra qualified.
+Counts are given in Table~\ref{tab:types}.
 
 \section{Methods}
 \subsection{Broad spectral-curve descriptors}\label{sec:features}
-Each spectrum is summarized by 31 deterministic descriptors (no target information). With $\lambda$
-in \textmu m, the upper convex hull $C(\lambda)$ of the spectrum over 0.70--2.50\,\textmu m defines
-the continuum-removed spectrum $\rho(\lambda)=R(\lambda)/C(\lambda)$. For band I (search window
+Each spectrum is summarized by 31 deterministic descriptors (Fig.~\ref{fig:features}). With $\lambda$ in
+\textmu m, the upper convex hull $C(\lambda)$ of the spectrum over 0.70--2.50\,\textmu m defines the
+continuum-removed spectrum $\rho(\lambda)=R(\lambda)/C(\lambda)$. For band I (search window
 0.80--1.30\,\textmu m) and band II (1.65--2.45\,\textmu m) we compute:
 \begin{itemize}
 \item centre $\lambda_c$: minimum of $\rho$, refined by the vertex of a five-point quadratic fit;
@@ -106,11 +97,17 @@ the continuum-removed spectrum $\rho(\lambda)=R(\lambda)/C(\lambda)$. For band I
   $(A_{\rm right}-A_{\rm left})/A$ about $\lambda_c$; band-area ratio $\mathrm{BAR}=A_{II}/A_I$;
 \item a local 1.25\,\textmu m inflection depth relative to the 1.15--1.35\,\textmu m chord of $\rho$.
 \end{itemize}
-In addition we fit $R=a+b\lambda$ by least squares over 0.75--2.50\,\textmu m and keep
-\emph{slope} $b$, \emph{intercept} $a$ and the residual RMS (absolute and relative to the mean). We also keep the
-trapezoidal \emph{mean reflectance} over the same interval, the log-reflectance slopes over
-0.50--0.75 and 0.75--2.50\,\textmu m, the straight-line depths $D_1,D_2$ and slope $S$ of the
-earlier rule set, and the Lucey/Kumar plane coordinates, angles and OMAT radii.
+We also fit $R=a+b\lambda$ by least squares over 0.75--2.50\,\textmu m and keep the \emph{slope} $b$, the
+\emph{intercept} $a$ and the residual RMS (absolute and relative to the mean). Further descriptors are the
+trapezoidal \emph{mean reflectance} over the same interval, the log-reflectance slopes over 0.50--0.75 and
+0.75--2.50\,\textmu m, the straight-line depths $D_1,D_2$ and slope $S$ of the earlier rule set, and the
+Lucey/Kumar plane coordinates, angles and OMAT radii.
+
+\begin{figure}[H]\centering\includegraphics[width=0.85\textwidth]{features_illustration.png}
+\caption{Broad spectral-curve descriptors on two RELAB Apollo spectra (a pyroxene separate and a mare
+soil) on the M$^3$ band basis. Left: reflectance, upper convex hull and least-squares linear fit (mean
+reflectance marked). Right: continuum-removed spectra with band I/II centres, depths and full widths at
+half depth.}\label{fig:features}\end{figure}
 
 \subsection{Bounded target links}
 Let $y$ be a target with admissible interval $(0,U)$. Every regressor $f$ is trained on
@@ -118,129 +115,212 @@ $z=\operatorname{logit}(y/U)=\log\{y/(U-y)\}$ and predicts
 \begin{equation}
 \hat y=\frac{U}{1+e^{-f(\mathbf x)}}\in(0,U).
 \end{equation}
-For FeO we compare $U=100$ wt.\% (mass-fraction bound) and $U=50$ wt.\% (lunar-plausible bound: above every
-common lunar silicate and approximately ilmenite, 47.3 wt.\%). For $\IsFeO$ we use $U=150$ and,
+For FeO we compare $U=100$ wt.\% (mass-fraction bound) and $U=50$ wt.\% (lunar-plausible bound, above
+every common lunar silicate and close to ilmenite, 47.3 wt.\%). For $\IsFeO$ we use $U=150$ and,
 alternatively, a log link $\hat y=e^{f}$. The identity link (no bound) is the reference. Averages of
 bounded predictions (the committee) remain bounded.
 
 \subsection{Regression families}
 We evaluate 21 regressors with small grids: ridge, elastic net, Bayesian ridge, ARD, Huber, PLS and PCR
-(on log reflectance), an additive cubic-spline model with ridge penalty (GAM-like), kernel ridge with
-RBF and Laplacian kernels, RBF support-vector regression (SVR), Gaussian-process regression with an ARD
+(on log reflectance), an additive cubic-spline model with ridge penalty (GAM-like), kernel ridge with RBF
+and Laplacian kernels, RBF support-vector regression (SVR), Gaussian-process regression with an ARD
 Mat\'ern-5/2 kernel, distance-weighted $k$-nearest neighbours, random forest, ExtraTrees, Huber gradient
-boosting, histogram gradient boosting, XGBoost, LightGBM, a histogram boosting model with monotone constraints
+boosting, histogram gradient boosting, XGBoost, LightGBM, histogram boosting with monotone constraints
 (FeO non-decreasing in band-I depth/area and Lucey angle, non-increasing in albedo), and a multilayer
-perceptron. A committee averages ExtraTrees, HistGB, SVR, kernel ridge and GP. This member set was fixed
-before any result was computed. Inputs are the descriptors of \S\ref{sec:features}, alone or concatenated with the 74 bands.
+perceptron. A committee averages ExtraTrees, HistGB, SVR, kernel ridge and GP; this member set was fixed
+before any result was computed. Inputs are the descriptors of \S\ref{sec:features}, alone or concatenated
+with the 74 bands.
 
 \subsection{Lucey and Kumar baselines}
 With $x=R_{750}$ and $y=R_{950}/R_{750}$, the published Lucey estimate is
 $\widehat\FeO=17.427\,\theta-7.565$ with $\theta=-\arctan\{(y-1.19)/(x-0.08)\}$ (principal branch) or the
 quadrant-aware $\theta=[-\operatorname{atan2}(y-1.19,x-0.08)]\bmod2\pi$. Kumar's M$^3$ variant uses
-three-band means, origin $(0.08,1.18)$ and $\widehat\FeO=12.92H-2.107$ or $10.59H^{1.209}$. The power law is undefined
-for $H<0$ (6 of 107 parents), and we report its coverage instead of substituting values. Because the published
-constants were calibrated on other data, we also \emph{recalibrate} both algorithms within every outer fold:
-origin and $(a,b)$ in $\widehat\FeO=a\theta+b$, or bounded $\widehat\FeO=U\sigma(a\theta+b)$, fitted by robust
-weighted least squares on training parents. No published $\IsFeO$ formula exists. The baseline maps
+three-band means, origin $(0.08,1.18)$ and $\widehat\FeO=12.92H-2.107$ or $10.59H^{1.209}$. The power law is
+undefined for $H<0$ (6 of 107 parents); we report its coverage instead of substituting values. Because the
+published constants were calibrated on other data, we also \emph{recalibrate} both algorithms within every
+outer fold: origin and $(a,b)$ in $\widehat\FeO=a\theta+b$, or bounded $\widehat\FeO=U\sigma(a\theta+b)$, by
+robust weighted least squares on training parents. No published $\IsFeO$ formula exists; the baseline maps
 $\mathrm{OMAT}=\{(x-x_0)^2+(y-y_0)^2\}^{1/2}$ to $\IsFeO$ via $\log\IsFeO=a+b\,\mathrm{OMAT}$, with fixed or
-refitted origin, again fitted only on training parents.
+refitted origin, fitted only on training parents.
 
 \subsection{Validation}
-Spectra of one Apollo parent never straddle training and test. The outer loop assigns parents at
-random to 5 folds and is repeated with 3 seeds. Within each outer training set, GroupKFold(4) over
-parents selects hyper-parameters by parent-mean MAE in original units, after the inverse link. Training rows
-are weighted $1/n_g$ ($n_g$ = spectra of parent $g$) so that each parent counts equally, matching the
-evaluation unit. Metrics are computed on parent means: MAE, RMSE, $R^2$ and bias. Uncertainty comes from a
-parent bootstrap (2000 resamples). Model--baseline comparisons use a paired parent bootstrap of the MAE
-difference on exactly the parents where both methods give predictions.
+Spectra of one Apollo parent never straddle training and test. The outer loop assigns parents at random to
+5 folds and is repeated with 3 seeds. Within each outer training set, GroupKFold(4) over parents selects
+hyper-parameters by parent-mean MAE in original units (after the inverse link). Training rows are weighted
+$1/n_g$ ($n_g$ = spectra of parent $g$) so that each parent counts equally, matching the evaluation unit.
+Metrics are computed on parent means: MAE, RMSE, $R^2$ and bias. Uncertainty comes from a parent bootstrap
+(2000 resamples). Model--baseline comparisons use a paired parent bootstrap of the MAE difference on exactly
+the parents where both methods give predictions. All scatter plots show held-out (out-of-fold) parent means
+from one repeat; tables report repeat averages.
 
 \subsection{Mineral-type classifiers}
 \emph{Optimized rule list.} An ordered decision list with 14 thresholds:
 opaque if $\bar R\le t_1$, relative linear-fit RMS $\ge t_2$ and $\lambda_{c,I}\ge t_3$; plagioclase if
 $\lambda_{c,I}\ge t_4$ and $\bar R\ge t_5$ (the 1.25\,\textmu m plagioclase band shifts the band-I minimum);
 olivine if $\lambda_{c,I}\ge t_6$, $W_I\ge t_7$ and $\mathrm{BAR}\le t_8$; pyroxene if $D_I\ge t_9$ and
-$\mathrm{BAR}\ge t_{10}$; glass if $W_I\ge t_{11}$ and $\lambda_{c,II}\ge t_{12}$; soil if relative RMS $\le t_{13}$
-(mare if $\bar R\le t_{14}$, else highland); otherwise breccia/mixed. The thresholds are fitted on the training
-parents of each fold by differential evolution, maximizing parent-weighted balanced accuracy.
-\emph{Comparators:} the earlier hand-set rules (straight-line $D_1,D_2$, mean reflectance and slope), CART of
-depth 4 and 6, nearest centroid, LDA, multinomial logistic regression, RBF SVM and random forests on the
-descriptors or on the raw bands. Validation uses StratifiedGroupKFold(5) by parent, repeated 3 times.
+$\mathrm{BAR}\ge t_{10}$; glass if $W_I\ge t_{11}$ and $\lambda_{c,II}\ge t_{12}$; soil if relative RMS $\le
+t_{13}$ (mare if $\bar R\le t_{14}$, else highland); otherwise breccia/mixed. Thresholds are fitted on the
+training parents of each fold by differential evolution, maximizing parent-weighted balanced accuracy.
+\emph{Comparators:} the earlier hand-set rules (\texttt{mineral\_rules.json}: straight-line $D_1,D_2$, mean
+reflectance and slope), CART of depth 4 and 6, nearest centroid, LDA, multinomial logistic regression, RBF
+SVM and random forests on the descriptors or on the raw bands. Validation uses StratifiedGroupKFold(5) by
+parent, repeated 3 times.
 
 \emph{FeO from type.} A predicted type $k$ is mapped to (a) an a-priori typical FeO $F_k$ from lunar
 petrology (plagioclase 0.4, pyroxene 18, olivine 14, opaque 46, glass 19, mare soil 16, highland soil 5.5,
-breccia 8 wt.\%); (b) the median training-fold FeO of type $k$; (c) a within-type bounded Lucey regression; or (d)
-the probability-weighted average $\sum_k p_kF_k$.
+breccia 8 wt.\%); (b) the median training-fold FeO of type $k$; (c) a within-type bounded Lucey regression;
+or (d) the probability-weighted average $\sum_k p_kF_k$.
 
-\section{Results}
+\section{Results on RELAB Apollo spectra}
 \subsection{FeO}
-Table~\ref{tab:feo} and Fig.~\ref{fig:feo} summarize the combined target. Eight ML families and the committee reach
-parent MAE $\le2.2$ wt.\%. The best is bounded SVR ($1.99\pm0.13$ over repeats; 95\% bootstrap CI 1.50--2.31). The
-leading models are statistically indistinguishable from each other, but every one is better than the
-best empirical algorithm. On Kumar's 101 defined parents the paired MAE differences of the eight
-leading models lie between $-0.58$ and $-0.86$ wt.\%, and all CIs exclude zero. The published Lucey algorithm
-performs poorly on laboratory spectra (MAE 3.87 with the quadrant-aware branch, 6.57 with the principal
-branch). Recalibrating it per fold helps (3.15) but does not reach ML accuracy: the two-variable Lucey plane
-does not contain enough information. On direct-only chemistry (33 parents) SVR reaches 2.71 against
-Kumar's 3.50 (31 parents; paired $-0.93$, CI $[-1.77,-0.08]$). With the cleaned target the committee reaches 1.94.
+Table~\ref{tab:feo}, Fig.~\ref{fig:feoml} (ML) and Fig.~\ref{fig:feobase} (Lucey/Kumar) summarize the
+combined target. Eight ML families and the committee reach parent MAE $\le2.2$ wt.\%. The best is bounded
+SVR ($1.99\pm0.13$ over repeats; 95\% bootstrap CI 1.50--2.31). The leading models are statistically
+indistinguishable from each other, but each is better than the best empirical algorithm. On Kumar's 101
+defined parents the paired MAE differences of the eight leading models lie between $-0.58$ and $-0.86$
+wt.\%, and every CI excludes zero. The published Lucey algorithm performs poorly on laboratory spectra (MAE
+3.87 with the quadrant-aware branch, 6.57 with the principal branch, including negative predictions).
+Per-fold recalibration helps (3.15 bounded) but does not reach ML accuracy: the two-variable Lucey plane does
+not hold enough information. Visually the Kumar scatter looks good, but it omits the six parents where the
+power law is undefined, and its residuals at FeO $>15$ wt.\% are larger than those of SVR.
 
-\paragraph{Effect of the bound.} On identical folds (Table~\ref{tab:link}), the identity link produces negative held-out
-FeO in 14 of 21 models and up to 84 wt.\% for linear models. The logit link with $U=100$ removes negatives, but
-because $\sigma$ saturates slowly, linear and kernel models still extrapolate to 50--100 wt.\% on atypical
-spectra. With $U=50$ every model stays within lunar-plausible values, and MAE slightly improves for 20 of 21
-models. The bound therefore costs no accuracy and acts as a useful inductive bias.
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{feo_ml_grid.png}
+\caption{Ground-truth versus held-out FeO for nine bounded (logit, $U=50$) ML models trained on RELAB
+(Apollo-parent means, repeat 0; colours = chemistry association; shaded = inadmissible $<0$).}\label{fig:feoml}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{feo_baselines_grid.png}
+\caption{Same folds and parents as Fig.~\ref{fig:feoml} for the Kumar and Lucey algorithms, published
+and per-fold recalibrated. Off-scale and negative predictions are counted in each panel.}\label{fig:feobase}\end{figure}
+
+\paragraph{Direct chemistry only.} Restricting truth to the 33 parents whose chemistry was measured on the
+RELAB specimen (Fig.~\ref{fig:direct}), bounded SVR reaches 2.71 (repeat mean) against Kumar's 3.50 on 31
+parents (paired $-0.93$, CI $[-1.77,-0.08]$). The ML advantage is therefore not an artefact of parent-level
+chemistry inheritance. With the cleaned target (mineral separates removed, Fig.~\ref{fig:clean}) the committee
+reaches 1.94.
+
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{feo_direct_grid.png}
+\caption{FeO with specimen-direct chemistry only (33 parents): SVR, committee, Kumar (published power law)
+and Lucey (published).}\label{fig:direct}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{feo_clean_grid.png}
+\caption{FeO with the cleaned target (28 mineral-separate spectra with inherited bulk FeO removed).}\label{fig:clean}\end{figure}
+
+\paragraph{Effect of the bound.} On identical folds (Table~\ref{tab:link}, Fig.~\ref{fig:link}), the identity
+link produces negative held-out FeO in 14 of 21 models and up to 84 wt.\% for linear models. The logit link
+with $U=100$ removes negatives, but because $\sigma$ saturates slowly, linear and kernel models still
+extrapolate to 50--100 wt.\% on atypical spectra. With $U=50$ every model stays within lunar-plausible values,
+and MAE slightly improves for 20 of 21 models. The bound costs no accuracy and acts as a useful inductive bias.
+
+\begin{figure}[H]\centering
+\includegraphics[width=\textwidth]{link_identity_grid.png}\\[2pt]
+\includegraphics[width=\textwidth]{link_logit50_grid.png}
+\caption{Link ablation on identical folds. Top: identity link (unbounded). Bottom: logit link with
+$U=50$ wt.\%. Shaded region: inadmissible negative FeO.}\label{fig:link}\end{figure}
+
+\paragraph{M$^3$-compatible band set.} Orbital Stage-1 extraction keeps M$^3$ bands 3--85, so the two
+shortest bands (461 and 501 nm) are unavailable. Retraining on bands 3--74 with descriptors that start at
+535 nm gives SVR 2.03, committee 2.04 and random forest 2.07 wt.\% (Fig.~\ref{fig:m3compat}), statistically
+identical to the full band set. These are the models deployed on M$^3$ data.
+
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{feo_m3compat_grid.png}
+\caption{FeO models trained on the M$^3$-compatible band set (bands 3--74, 535--2537 nm).}\label{fig:m3compat}\end{figure}
 
 \subsection{$I_s$/FeO}
-Bounded SVR achieves MAE $8.91\pm0.50$, RMSE 12.0 and $R^2=0.79$ on 29 parents
-(Table~\ref{tab:isfeo}, Fig.~\ref{fig:isfeo}). Recalibrated OMAT reaches 19.5, which is barely better than
-the null predictor (22.9). The paired difference is $-10.7$ (CI $[-15.9,-5.4]$). All predictions are positive.
+Bounded SVR reaches MAE $8.91\pm0.50$, RMSE 12.0 and $R^2=0.79$ on 29 parents (Table~\ref{tab:isfeo},
+Fig.~\ref{fig:isfeo}). Recalibrated OMAT reaches 19.5, barely better than the null predictor (22.9); its
+scatter is nearly flat, confirming that OMAT ranks maturity only weakly in laboratory spectra. The paired
+difference is $-10.7$ (CI $[-15.9,-5.4]$). All predictions are positive. On the M$^3$-compatible band set
+SVR gives 8.70 and the committee 10.8.
 
-\subsection{External laboratory test (Adams)}
-Applying RELAB-trained models unchanged to the Adams spectra (Fig.~\ref{fig:adams}) gives FeO MAE 2.55--2.75 for ML
-and 2.51 for the published Kumar power law. All methods share a negative bias near $-2.4$ wt.\% and
-compress the high-FeO mare soils. Rank correlation stays high (Spearman 0.89--0.93), which points to a
-systematic radiometric or chemistry offset between laboratories rather than model failure. For $\IsFeO$, flexible
-models trained on only 29 parents transfer poorly (SVR 19.0; $k$-NN 10.6; recalibrated OMAT 11.5). Adding Adams samples to the
-training groups (cross-validation over 80 groups) brings SVR to 9.8 on RELAB parents and 10.3 on Adams
-samples (Fig.~\ref{fig:aug}).
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{isfeo_scatter_comparison.png}
+\caption{Ground-truth versus held-out $I_s$/FeO (29 RELAB parents). Top: bounded ML models. Bottom: OMAT
+recalibrations (Lucey and Kumar planes) and the null predictor.}\label{fig:isfeo}\end{figure}
 
 \subsection{Mineralogical type}
-Table~\ref{tab:cls} and Fig.~\ref{fig:conf} show the classification results. Optimized rules raise parent-weighted balanced accuracy
-from 0.20 (earlier rules) to 0.56 and recover opaque, olivine, plagioclase and pyroxene with recall 1.00,
-0.69, 0.68 and 0.62. Their remaining confusion is among the weak-band classes (glass, mare and highland soil,
-breccia). A random forest on the same 31 descriptors reaches 0.67. The same forest on the raw 74 bands reaches only 0.51,
-so the broad curve descriptors carry the mineralogical information more efficiently than the raw spectrum.
-The fitted thresholds are physically sensible: plagioclase-bearing spectra are bright with band-I minima beyond
-1.06\,\textmu m, olivine has a broad (FWHM $>0.34$\,\textmu m) band I centred beyond 1.05\,\textmu m with BAR $<0.71$, and pyroxene
-has deep band I ($D_I>0.40$) with BAR $>0.57$.
+Table~\ref{tab:cls} and Fig.~\ref{fig:conf} show the classification results. Optimized rules raise
+parent-weighted balanced accuracy from 0.20 (earlier rules) to 0.56 and recover opaque, olivine, plagioclase
+and pyroxene with recall 1.00, 0.69, 0.68 and 0.62. Their remaining confusion is among the weak-band classes
+(glass, mare and highland soil, breccia). A random forest on the same 31 descriptors reaches 0.67. The same
+forest on the raw 74 bands reaches only 0.51, so the broad curve descriptors carry the mineralogical
+information more efficiently than the raw spectrum. The fitted thresholds are physically sensible:
+plagioclase-bearing spectra are bright with band-I minima beyond 1.06\,\textmu m; olivine has a broad (FWHM
+$>0.34$\,\textmu m) band I centred beyond 1.05\,\textmu m with BAR $<0.71$; pyroxene has deep band I
+($D_I>0.40$) with BAR $>0.57$.
 
-FeO assigned from predicted type (Fig.~\ref{fig:type}) gives MAE 2.51 wt.\% (random-forest types + textbook values),
-2.30 with the true metadata type, and 3.39 with optimized-rule types. Type-based FeO is therefore already
-competitive with the Lucey/Kumar algorithms. It also provides an interpretable consistency check on
-regression outputs, for example flagging a high-FeO prediction for a spectrum classified as plagioclase.
+FeO assigned from predicted type (Fig.~\ref{fig:type}) gives MAE 2.51 wt.\% (random-forest types + textbook
+values), 2.30 with the true metadata type, and 3.39 with optimized-rule types. Type-based FeO is therefore
+competitive with Lucey/Kumar, and it gives an interpretable consistency check on regression outputs, for
+example flagging a high-FeO prediction for a spectrum classified as plagioclase.
+
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{mineral_type_confusion.png}
+\caption{Confusion matrices (held-out parents): earlier hand-set rules, optimized rules, random forest on
+descriptors.}\label{fig:conf}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{feo_from_mineral_type.png}
+\caption{FeO assigned from predicted mineralogical type (target \texttt{feo\_clean}).}\label{fig:type}\end{figure}
+
+\subsection{Side check on an independent laboratory (Adams)}
+As a secondary check only, RELAB-trained models were applied unchanged to 93 Adams (Brown/LS-JBA) spectra
+of 64 Apollo/Luna samples with literature chemistry \citep{bhatt2012}. FeO MAE was 2.55--2.75 for ML and 2.51
+for Kumar's power law; every method shared a negative bias near $-2.4$ wt.\% while rank correlation stayed high
+(Spearman 0.89--0.93). This points to a systematic offset between laboratories (radiometric or chemistry
+compilation) rather than a model failure, and it is a reminder that reflectance harmonization matters for
+orbital use. For $\IsFeO$, models trained on 29 parents transferred poorly (SVR 19.0, $k$-NN 10.6, OMAT 11.5);
+adding the Adams samples to training brought SVR to 9.8 on RELAB and 10.3 on Adams. Details and figures are in
+the code repository (\texttt{results/external\_adams}); whether this check enters a short paper is to be decided.
+
+\section{Application to M$^3$ orbital data: processing chain and readiness}\label{sec:m3}
+\paragraph{Target data.} The first target is the global-mode Level-2 reflectance cube
+M3G20090528T213152 (RFL, with LOC and OBS backplanes): 31\,166 lines $\times$ 304 samples $\times$ 85 bands,
+3.22~GB for the RFL image alone.
+
+\paragraph{Chain.} (1) Stage-1 extraction (project script) writes one headerless line$\times$sample text grid
+per band 3--85 (nodata $-999$) and a manifest with band centres; at about 16~MB per 48 lines, the full cube
+expands to roughly 10~GB. (2) The v7 noise explorer computes a ``non-curve'' score per pixel (robust residual
+from a smooth curve; definition unchanged). (3) The project's v1 mineral classifier assigns band-shape
+labels. (4) The v6 application streams the grids in line chunks, checks wavelengths against the training
+basis (tolerance 2 nm), fills gaps of at most two bands, removes up to three isolated single-band spikes
+(robust $z>8$), optionally applies Savitzky--Golay smoothing, and predicts: bounded SVR and committee FeO with
+committee spread; FeO from predicted type; $\IsFeO$ from SVR and $k$-NN trained on RELAB+Adams; type from the
+random forest and the optimized rules. (5) Each pixel gets a domain flag: invalid spectrum, Mahalanobis
+outlier in descriptor space relative to RELAB, committee spread $>3$ wt.\%, or noisy (non-curve robust $z>8$).
+
+\paragraph{Verification on a synthetic cube.} Because the PDS hosts were not reachable from the processing
+environment, the chain was verified end-to-end on a synthetic M$^3$-format ENVI cube (48 lines $\times$ 304
+samples $\times$ 85 bands) whose pixels are RELAB spectra with controlled defects: clean, white noise of
+0.002/0.005/0.010 reflectance, single-band spikes, and band dropouts. All stages ran without modification of
+the project scripts. Since the pixels reuse training spectra, the numbers below measure pipeline and noise
+sensitivity only, not accuracy on the Moon. Committee FeO MAE against the known truth was 0.79 (clean), 0.78
+(dropouts) and 0.83 (spikes; 2.52 without despiking). White noise raised it to 1.34, 1.88 and 2.58 wt.\%;
+Savitzky--Golay smoothing (window 7) reduced these to 1.16, 1.63 and 2.13 (Fig.~\ref{fig:noise}). The noise
+flag (non-curve robust $z>8$) marked 1074 of 2448 pixels at the 0.010 noise level, none at lower levels and
+no clean, spike or dropout pixels. On the full cube the noise explorer
+is projected to take about 40 minutes.
+
+\begin{figure}[H]\centering\includegraphics[width=0.7\textwidth]{m3_fixture_noise.png}
+\caption{Synthetic M$^3$-format cube built from RELAB spectra: committee FeO MAE against known truth by defect
+class, with despiking only and with Savitzky--Golay smoothing. Pipeline test, not an orbital result.}\label{fig:noise}\end{figure}
+
+\todo{Orbital results: FeO, $\IsFeO$ and type maps for M3G20090528T213152; fraction of flagged pixels;
+comparison with Lucey/Kumar maps and with independent compositional products over mare/highland units and
+landing sites; photometric and thermal considerations.}
 
 \section{Discussion}
-\todo{expand} (1) The bounded link is cheap, removes physically impossible values and does not cost accuracy.
-The lunar-plausible cap is preferable to the generic 100\% bound. (2) Lucey/Kumar ``look good'' on scatter plots
-partly because undefined cases are dropped and because the scatter is dominated by well-behaved soils. On
-matched parents and with full coverage, ML is clearly better within one laboratory. (3) The external Adams test
-is the main warning for orbital use: under a change of radiometric system the ML gain disappears and all methods
-share a bias. Harmonizing reflectance (photometric normalization, cross-laboratory or laboratory-to-orbit
-calibration) is therefore at least as important as model choice. (4) $\IsFeO$ needs more independent samples. A model
-trained on RELAB+Adams is recommended for deployment. (5) Mineral type from broad descriptors is useful in its own right
-and as a sanity layer for FeO maps.
-
-\section{Application to M$^3$ orbital data}
-\todo{To be added: snapshot(s) and preprocessing (thermal correction, photometric normalization to the
-laboratory geometry), application of the bounded SVR/committee FeO, RELAB+Adams $\IsFeO$ model and optimized rules;
-domain flags (Mahalanobis distance in descriptor space, committee spread); comparison with Lucey/Kumar maps and
-with independent compositional products over known mare/highland units and Apollo/Luna landing sites.}
+\todo{expand} (1) The bounded link is cheap, removes physically impossible values and costs no accuracy;
+the lunar-plausible cap is preferable to the generic 100\% bound. (2) Lucey/Kumar ``look good'' on scatter
+plots partly because undefined cases are dropped and the scatter is dominated by well-behaved soils. On matched
+parents and with full coverage, ML is clearly better on RELAB, including on specimen-direct chemistry. (3)
+Dropping the two shortest bands for M$^3$ compatibility costs nothing. (4) $\IsFeO$ needs more independent
+samples; OMAT is a weak proxy. (5) Mineral type from broad descriptors is useful in its own right and as a
+sanity layer for FeO maps. (6) The largest open risk for orbital use is the laboratory-to-orbit reflectance
+difference (photometry, thermal tail, calibration), which the domain flags expose but do not correct.
 
 \section{Conclusions}
 \todo{finalize after the M$^3$ section.}
 
 \section*{Data and code availability}
 All code and results: \texttt{M3\_RELAB\_Atlas\_Crosswalk\_v1/m3\_feo\_ml\_v6} (branch \texttt{claude/feo-ml-v6}),
-reproducible with \texttt{run\_all.sh}.
+reproducible with \texttt{run\_all.sh}; M$^3$ application in \texttt{m3/}.
 
 % ------------------------------------------------------------------ tables
 \begin{table}[H]\centering\small
@@ -255,6 +335,7 @@ $k$-NN & 107 & 2.09 & 3.45 & 0.68 & 0.23--21.5\\
 LightGBM & 107 & 2.12 & 3.20 & 0.72 & 0.19--22.3\\
 ExtraTrees & 107 & 2.17 & 3.25 & 0.72 & 0.42--20.8\\
 SVR-RBF, cap 100 & 107 & 2.03 & 3.05 & 0.75 & 0.22--35.2\\
+SVR-RBF, bands 3--74 & 107 & 2.03 & 2.99 & 0.76 & 0.20--29.1\\
 Kumar, published power (principal) & 101 & 2.63 & 3.49 & 0.66 & 0.31--18.3\\
 Lucey, recalibrated bounded & 107 & 3.15 & 4.17 & 0.53 & 0.17--21.6\\
 Lucey, recalibrated linear & 107 & 3.24 & 4.48 & 0.46 & $-30.2$--18.7\\
@@ -286,6 +367,7 @@ Committee mean & log & 10.80 & 14.46 & 0.69\\
 Kumar OMAT, recalibrated origin & log & 19.51 & 23.54 & 0.19\\
 Lucey OMAT, recalibrated origin & log & 19.60 & 23.63 & 0.18\\
 Lucey OMAT, fixed origin & log & 21.54 & 25.26 & 0.06\\
+SVR-RBF, bands 3--74 & logit, cap 150 & 8.70 & 11.80 & 0.79\\
 Null & -- & 22.90 & 27.77 & $-0.13$\\\bottomrule
 \end{tabular}\end{table}
 
@@ -302,27 +384,6 @@ mare soil & 208 & 49 & CART depth 4 & 0.52 & 0.54\\
 highland soil & 361 & 57 & Random forest (raw bands) & 0.51 & 0.51\\
 breccia & 233 & 37 & Earlier hand-set rules & 0.20 & 0.24\\\bottomrule
 \end{tabular}\end{table}
-
-% ------------------------------------------------------------------ figures
-\begin{figure}[H]\centering\includegraphics[width=\textwidth]{feo_scatter_comparison.png}
-\caption{Ground-truth versus held-out FeO (Apollo-parent means; colours = chemistry association;
-shaded = inadmissible $<0$). Top: bounded ML. Bottom: Kumar (published), Lucey (published, atan2) and Lucey
-(recalibrated, bounded).}\label{fig:feo}\end{figure}
-
-\begin{figure}[H]\centering\includegraphics[width=\textwidth]{isfeo_scatter_comparison.png}
-\caption{Ground-truth versus held-out $I_s$/FeO for bounded ML models and OMAT baselines.}\label{fig:isfeo}\end{figure}
-
-\begin{figure}[H]\centering\includegraphics[width=\textwidth]{adams_external_feo.png}
-\caption{External test: RELAB-trained FeO models applied to 64 Adams samples (Bhatt 2012 chemistry).}\label{fig:adams}\end{figure}
-
-\begin{figure}[H]\centering\includegraphics[width=0.8\textwidth]{is_feo_adams_augmented.png}
-\caption{$I_s$/FeO with Adams samples added to the training groups, scored separately on RELAB parents and Adams samples.}\label{fig:aug}\end{figure}
-
-\begin{figure}[H]\centering\includegraphics[width=\textwidth]{mineral_type_confusion.png}
-\caption{Confusion matrices (held-out parents): earlier rules, optimized rules, random forest on descriptors.}\label{fig:conf}\end{figure}
-
-\begin{figure}[H]\centering\includegraphics[width=\textwidth]{feo_from_mineral_type.png}
-\caption{FeO assigned from predicted mineralogical type (target \texttt{feo\_clean}).}\label{fig:type}\end{figure}
 
 \begin{thebibliography}{9}
 \bibitem[Lucey et al.(2000a)]{lucey2000feo} P.~G. Lucey, D.~T. Blewett, B.~L. Jolliff, Lunar iron and titanium abundance algorithms based on final processing of Clementine UVVIS images, \emph{J. Geophys. Res.} 105, 20297--20305 (2000).

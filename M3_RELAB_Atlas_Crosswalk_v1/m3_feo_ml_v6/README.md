@@ -145,15 +145,47 @@ results/figures/                                 paper figures
 paper/                                           first-draft manuscript (LaTeX) + figures it uses
 ```
 
-## Deployment to M3 (next step)
+## M3 application (`m3/`)
+
+Real M3 data (M3G20090528T213152, RFL 3.22 GB, 31,166 lines × 304 samples × 85 bands) could not be
+downloaded from this cloud environment: the proxy returns 403 for `planetarydata.jpl.nasa.gov` (and the
+ODE / PDS hosts). Run steps 1–3 on TACC (or allowlist the host), following
+`M3_CLAUDE_CLOUD_RUNBOOK_v1_2026-11-30.txt` from the v7 archive.
+
+1. Stage-1 extraction (v7 archive script): one headerless TSV per band 3–85 plus `{P}_stage1_manifest.json`
+   (≈16 MB per 48 lines, so ≈10 GB for the full cube).
+2. v7 noise explorer (`noncurve_score`, definition unchanged) and v1 mineral classifier (optional).
+3. Fit M3-compatible models (bands 3–74) and apply:
 
 ```bash
-python -m m3_feo_ml_v6.deploy fit   --out models_v6/
-python -m m3_feo_ml_v6.deploy apply --models models_v6/ --input m3_pixels_74band.csv --output m3_pred.csv
+export M3V6_FIRST_BAND=3
+python -m m3_feo_ml_v6.deploy fit --out models_v6_m3/
+python -m m3_feo_ml_v6.m3.apply_stage1 --stage1-dir STAGE1 --prefix M3G20090528T213152 \
+    --models models_v6_m3/ --output-dir v6out/ --noise-grid NOISE/..._noncurve_score.tsv \
+    [--mineral-dir MINERAL/] [--smooth-window 7] [--max-lines 480 for a test]
 ```
-Outputs bounded FeO (cap 50) from SVR and the committee, bounded Is/FeO (RELAB+Adams training),
-committee spread and a domain flag (1 invalid, 2 Mahalanobis distance in shape-feature space beyond the
-training 99th percentile, 4 committee spread > 3 wt.%). Binaries are not committed.
+Outputs `.npy` grids (feo_svr, feo_committee, spread, feo_from_type, is_feo_svr, is_feo_knn, type_rf,
+type_rules, mahalanobis_d2, domain_flag), a summary JSON and a quicklook PNG. Domain flag bits: 1 invalid,
+2 Mahalanobis outlier, 4 committee spread > 3 wt.%, 8 noisy (non-curve robust z > 8).
+
+M3-compatible CV (bands 3–74): FeO SVR 2.03, committee 2.04, RF 2.07 wt.%; Is/FeO SVR 8.70
+(`results/regression/*m3compat*`). No accuracy loss against the full band set.
+
+**Synthetic check** (`m3/make_fixture_cube.py`): a 48×304×85 ENVI cube built from RELAB spectra with clean,
+white-noise (0.002/0.005/0.010), spike and dropout columns ran through extractor → v7 noise → v1 classifier →
+`apply_stage1`. Committee FeO MAE vs truth: clean 0.79, dropouts 0.78, spikes 0.83 (2.52 without despike),
+white 1.34/1.88/2.58 (SG window 7: 1.16/1.63/2.13). These are training spectra, so this tests the pipeline
+and noise sensitivity, not accuracy on the Moon. Figure: `m3/figure_noise.py`.
+
+For a CSV of pixels already on the 74-band basis, `python -m m3_feo_ml_v6.deploy apply --models ... --input
+pixels.csv --output pred.csv` still works. Binaries and cubes are not committed.
+
+## Paper
+
+`paper/m3_feo_isfeo_mineral_v6.tex` (RELAB-focused draft; Adams is a short side check; M3 section describes
+the chain and the synthetic test). `paper/m3_feo_isfeo_mineral_v6_quickread.pdf` is a quick-read rendering made
+by `paper/build_quick_pdf.py` (pandoc + matplotlib mathtext + weasyprint), because no TeX distribution could
+be installed here. Compile the .tex with pdflatex for the real layout.
 
 ## Caveats
 

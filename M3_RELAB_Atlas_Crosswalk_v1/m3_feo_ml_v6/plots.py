@@ -83,6 +83,9 @@ def main():
     ap.add_argument("--repeat", type=int, default=0)
     ap.add_argument("--panels", nargs="*", default=None, help="method|link for the comparison figure")
     ap.add_argument("--clip-view", type=float, nargs=2, default=None, help="fixed axis limits")
+    ap.add_argument("--out", type=Path, default=None, help="comparison figure path (default <run>/scatter_comparison.png)")
+    ap.add_argument("--ncol", type=int, default=3)
+    ap.add_argument("--no-singles", action="store_true")
     a = ap.parse_args()
     run = Path(a.run)
     oof = pd.read_csv(run / "oof_predictions.csv.gz")
@@ -92,7 +95,7 @@ def main():
     oof = oof[oof["repeat"] == a.repeat]
     n_total = oof[GROUP][oof[ycol].notna()].nunique()
     out = run / "scatter"; out.mkdir(exist_ok=True)
-    for (meth, link), d in oof.groupby(["method", "link"]):
+    for (meth, link), d in ([] if a.no_singles else oof.groupby(["method", "link"])):
         agg = parent_frame(d, ycol)
         if agg.empty:
             continue
@@ -111,14 +114,16 @@ def main():
         panels += [(r.method, r.link) for r in base.itertuples()]
     frames = [parent_frame(oof[(oof["method"] == m) & (oof["link"] == l)], ycol) for m, l in panels]
     lim = tuple(a.clip_view) if a.clip_view else limits(frames, ycol)
-    nc = 3; nr = int(np.ceil(len(panels) / nc))
+    nc = a.ncol; nr = int(np.ceil(len(panels) / nc))
     fig, axes = plt.subplots(nr, nc, figsize=(4.2 * nc, 4.4 * nr), dpi=150, squeeze=False)
     for i, ((m, l), f) in enumerate(zip(panels, frames)):
         scatter(axes.flat[i], f, f"{m} [{l}]", unit, lim, n_total, show_legend=(i == 0))
     for j in range(len(panels), nr * nc):
         axes.flat[j].axis("off")
-    fig.tight_layout(); fig.savefig(run / "scatter_comparison.png"); plt.close(fig)
-    print("wrote", out, run / "scatter_comparison.png")
+    target = a.out or (run / "scatter_comparison.png")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    fig.tight_layout(); fig.savefig(target); plt.close(fig)
+    print("wrote", target)
 
 
 if __name__ == "__main__":
