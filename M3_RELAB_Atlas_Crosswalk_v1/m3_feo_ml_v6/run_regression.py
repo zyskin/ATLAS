@@ -163,7 +163,11 @@ def main():
     ap.add_argument("--tag", default="")
     ap.add_argument("--n-jobs", type=int, default=4)
     ap.add_argument("--no-baselines", action="store_true")
+    ap.add_argument("--first-band", type=int, default=1,
+                    help="3 = M3-compatible models using b03..b74 only (set before features are imported)")
     a = ap.parse_args()
+    if a.first_band != int(os.environ.get("M3V6_FIRST_BAND", "1")):
+        raise SystemExit("set M3V6_FIRST_BAND=%d in the environment to match --first-band" % a.first_band)
 
     df, ycol, kind = load_frame(a.target)
     if a.cap:

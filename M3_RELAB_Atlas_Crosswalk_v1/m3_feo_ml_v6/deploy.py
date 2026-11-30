@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Fit deployable bounded models on all Apollo/RELAB data and apply them to M3 spectra.
 
-fit:   python -m m3_feo_ml_v6.deploy fit --out models_v6/
+fit:   M3V6_FIRST_BAND=3 python -m m3_feo_ml_v6.deploy fit --out models_v6_m3/
+       (M3V6_FIRST_BAND=3: models use M3 bands 3-74 only, matching the Stage-1
+        extraction of source bands 3-85; omit for all 74 bands)
        (FeO: SVR-RBF and the 5-member committee, logit link cap 50 wt.%;
         Is/FeO: SVR-RBF logit cap 150 trained on RELAB+Adams, and k-NN on RELAB+Adams)
 apply: python -m m3_feo_ml_v6.deploy apply --models models_v6/ --input m3_pixels.csv --output pred.csv
@@ -51,12 +53,32 @@ def fit(out: Path):
     cols = list(dict.fromkeys(BAND_COLUMNS + SHAPE_FEATURES + [GROUP, ycol2]))
     both = pd.concat([rel[cols], a[cols]], ignore_index=True)
     bundle["is_feo"] = {n: _fit(both, ycol2, n, 150.0) for n in ("svr_rbf", "knn")}
+    # mineral type: random forest on band-shape descriptors + the optimized rule list
+    from sklearn.ensemble import RandomForestClassifier
+    from . import mineral_types as MT
+    md = MT.load_data()
+    yt = md["feo_type"].to_numpy()
+    rf = RandomForestClassifier(500, min_samples_leaf=2, random_state=0, n_jobs=4)
+    rf.fit(md[SHAPE_FEATURES].to_numpy(float), yt, sample_weight=MT.class_weights(yt, md[GROUP].to_numpy()))
+    p_rules, _ = MT.fit_rules(md, yt, MT.class_weights(yt, md[GROUP].to_numpy()), seed=123)
+    bundle["type"] = {"random_forest_shape": rf, "rule_thresholds": p_rules}
+    import os
+    bundle["first_band"] = int(os.environ.get("M3V6_FIRST_BAND", "1"))
     joblib.dump(bundle, out / "m3_feo_ml_v6_models.joblib")
     print("saved", out / "m3_feo_ml_v6_models.joblib")
 
 
-def apply(models: Path, inp: Path, outp: Path, chunk=20000):
+def load_bundle(models: Path):
+    import os
     b = joblib.load(models / "m3_feo_ml_v6_models.joblib")
+    fb = b.get("first_band", 1)
+    if fb != int(os.environ.get("M3V6_FIRST_BAND", "1")):
+        raise SystemExit(f"models were fitted with M3V6_FIRST_BAND={fb}; set the same value to apply them")
+    return b
+
+
+def apply(models: Path, inp: Path, outp: Path, chunk=20000):
+    b = load_bundle(models)
     res = []
     for d in pd.read_csv(inp, chunksize=chunk):
         X = d[BAND_COLUMNS].to_numpy(float)

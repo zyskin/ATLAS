@@ -1,0 +1,31 @@
+{
+ "target": "feo",
+ "links": [
+  "logit"
+ ],
+ "models": [
+  "svr_rbf",
+  "extra_trees",
+  "hist_gbm",
+  "kernel_ridge_rbf",
+  "gp_ard",
+  "random_forest",
+  "knn",
+  "lightgbm",
+  "ridge"
+ ],
+ "repeats": [
+  0,
+  1,
+  2
+ ],
+ "weighting": "parent",
+ "cap": 50.0,
+ "tag": "m3compat_cap50",
+ "n_jobs": 4,
+ "no_baselines": false,
+ "first_band": 3,
+ "target_column": "feo_wt_percent_mean",
+ "n_spectra": 523,
+ "n_parents": 107
+}

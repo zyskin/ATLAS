@@ -30,9 +30,18 @@ import math
 import numpy as np
 import pandas as pd
 
+import os
+
 from .common import BAND_COLUMNS, WL_NM
 
 LAM = WL_NM / 1000.0  # micrometres
+
+# First usable M3 band.  M3 Level-2 global-mode bands 1-2 (461, 501 nm) are
+# commonly excluded (the project's Stage-1 extraction keeps source bands 3-85),
+# so ``M3V6_FIRST_BAND=3`` builds every feature and raw-band input from
+# b03..b74 only ("M3-compatible" models).  Default 1 = all 74 bands.
+FIRST_BAND = int(os.environ.get("M3V6_FIRST_BAND", "1"))
+MODEL_BANDS = BAND_COLUMNS[FIRST_BAND - 1:]
 _EPS = 1e-9
 
 
@@ -50,7 +59,7 @@ I_B2 = _idx(1640, 2460)
 I_B1_AREA = _idx(695, 1560)
 I_B2_AREA = _idx(1540, 2500)
 I_LIN = _idx(745, 2500)
-I_UV = _idx(495, 755)
+I_UV = _idx(495 if FIRST_BAND <= 2 else 535, 755)
 B750, B950, B1000, B1250, B1500, B2000 = (_nearest(v) for v in (750, 950, 1000, 1250, 1500, 2000))
 B1150, B1350 = _nearest(1150), _nearest(1350)
 
@@ -120,7 +129,8 @@ def _line_depth(y, lam, left_nm, right_nm, s_lo, s_hi):
 def spectrum_features(y: np.ndarray) -> dict:
     y = np.asarray(y, float)
     out: dict[str, float] = {}
-    if not np.all(np.isfinite(y[1:73])) or np.any(y[1:73] <= 0):
+    lo = max(1, FIRST_BAND - 1)
+    if not np.all(np.isfinite(y[lo:73])) or np.any(y[lo:73] <= 0):
         return out
     lam = LAM
     # convex-hull continuum on 0.70-2.50 um
@@ -184,14 +194,14 @@ SHAPE_FEATURES = [
 def design_matrix(df: pd.DataFrame, family: str) -> tuple[np.ndarray, list[str]]:
     """Model inputs.  ``df`` must contain BAND_COLUMNS and (for shape) SHAPE_FEATURES."""
     if family == "raw":
-        return df[BAND_COLUMNS].to_numpy(float), list(BAND_COLUMNS)
+        return df[MODEL_BANDS].to_numpy(float), list(MODEL_BANDS)
     if family == "lograw":
-        return np.log(np.clip(df[BAND_COLUMNS].to_numpy(float), 1e-4, None)), [f"log_{c}" for c in BAND_COLUMNS]
+        return np.log(np.clip(df[MODEL_BANDS].to_numpy(float), 1e-4, None)), [f"log_{c}" for c in MODEL_BANDS]
     if family == "shape":
         return df[SHAPE_FEATURES].to_numpy(float), list(SHAPE_FEATURES)
     if family == "shape_raw":
-        return np.column_stack([df[SHAPE_FEATURES].to_numpy(float), df[BAND_COLUMNS].to_numpy(float)]), \
-            list(SHAPE_FEATURES) + list(BAND_COLUMNS)
+        return np.column_stack([df[SHAPE_FEATURES].to_numpy(float), df[MODEL_BANDS].to_numpy(float)]), \
+            list(SHAPE_FEATURES) + list(MODEL_BANDS)
     if family == "lucey_plane":
         return df[["R750", "R950_R750"]].to_numpy(float), ["R750", "R950_R750"]
     raise KeyError(family)
