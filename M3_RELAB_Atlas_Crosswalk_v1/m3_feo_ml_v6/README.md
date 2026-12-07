@@ -1,5 +1,7 @@
 # m3_feo_ml_v6 — bounded FeO, Is/FeO maturity and mineral type from M3-basis spectra
 
+**Start here:** [MODELS_GUIDE.md](MODELS_GUIDE.md) lists every model, its accuracy, how to run it on RELAB or M3 spectra, and links to all scatter plots.
+
 v6 is a clean restart on top of the prior attempts (v2–v5, `lucey_feature_analysis_v1`).
 It reads the same validated inputs and leaves every earlier folder unchanged.
 All code, results, scatter plots and the paper draft live in this folder.
