@@ -1,0 +1,11 @@
+# Exact versions the saved bundles were trained with (Python 3.13). Pickled scikit-learn models
+# should be loaded with the same scikit-learn version; otherwise retrain with deploy fit.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+matplotlib>=3.8
+xgboost==3.4.1
+lightgbm==4.7.0
+tabulate>=0.9

@@ -64,8 +64,33 @@ def fit(out: Path):
     bundle["type"] = {"random_forest_shape": rf, "rule_thresholds": p_rules}
     import os
     bundle["first_band"] = int(os.environ.get("M3V6_FIRST_BAND", "1"))
-    joblib.dump(bundle, out / "m3_feo_ml_v6_models.joblib")
-    print("saved", out / "m3_feo_ml_v6_models.joblib")
+    path = out / "m3_feo_ml_v6_models.joblib"
+    joblib.dump(bundle, path, compress=3)
+    _write_info(out, bundle, path)
+    print("saved", path)
+
+
+def _rule_dict(p):
+    from .mineral_types import RULE_PARAMS
+    return {n: float(x) for (n, _, _), x in zip(RULE_PARAMS, p)}
+
+
+def _write_info(out: Path, bundle, path: Path):
+    import hashlib, json, platform, sys
+    import sklearn, scipy
+    info = dict(
+        bundle_file=path.name, sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+        first_band=bundle["first_band"],
+        bands_used=f"M3 global bands {bundle['first_band']}-74",
+        feo_models={n: dict(family=m["family"], params={k: (v if isinstance(v, (int, float, str, bool)) or v is None else str(v)) for k, v in (m["params"] or {}).items()}) for n, m in bundle["feo"].items()},
+        is_feo_models={n: dict(family=m["family"], params={k: (v if isinstance(v, (int, float, str, bool)) or v is None else str(v)) for k, v in (m["params"] or {}).items()}) for n, m in bundle["is_feo"].items()},
+        feo_bound_wt_percent=50.0, is_feo_bound=150.0,
+        type_rule_thresholds=_rule_dict(bundle["type"]["rule_thresholds"]),
+        versions=dict(python=sys.version.split()[0], numpy=np.__version__, pandas=pd.__version__,
+                      scikit_learn=sklearn.__version__, scipy=scipy.__version__, joblib=joblib.__version__,
+                      platform=platform.platform()),
+    )
+    (out / "bundle_info.json").write_text(json.dumps(info, indent=1, default=str))
 
 
 def load_bundle(models: Path):
@@ -102,6 +127,15 @@ def apply(models: Path, inp: Path, outp: Path, chunk=20000):
         flag[ok & (d2 > dm["d2_p99"])] |= 2
         flag[(o["feo_committee_spread"] > 3).to_numpy()] |= 4
         o["mahalanobis_d2"] = d2; o["domain_flag"] = flag
+        if "type" in b:
+            from . import mineral_types as MT
+            from .mineral_labels import LITERATURE_FEO
+            t_rf = np.full(len(d), "", object); t_ru = np.full(len(d), "", object); f_t = np.full(len(d), np.nan)
+            if ok.any():
+                t_rf[ok] = b["type"]["random_forest_shape"].predict(S[ok])
+                t_ru[ok] = MT.apply_rules(dd[ok], b["type"]["rule_thresholds"])
+                f_t[ok] = [LITERATURE_FEO[t][0] for t in t_rf[ok]]
+            o["type_rf"] = t_rf; o["type_rules"] = t_ru; o["feo_from_type"] = f_t
         keep = [c for c in d.columns if c not in BAND_COLUMNS]
         res.append(pd.concat([d[keep], o], axis=1))
     pd.concat(res).to_csv(outp, index=False)

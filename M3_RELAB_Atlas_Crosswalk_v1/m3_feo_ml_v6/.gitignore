@@ -3,3 +3,4 @@ __pycache__/
 models_v6/
 paper/_math/
 paper/_quick.*
+!trained_models/*/*.joblib

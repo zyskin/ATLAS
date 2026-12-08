@@ -46,8 +46,8 @@ output times the bound). Nothing is clipped.
 | Paper draft (.tex + quick PDF) | [paper/](https://github.com/zyskin/ATLAS/tree/claude/feo-ml-v6/M3_RELAB_Atlas_Crosswalk_v1/m3_feo_ml_v6/paper) |
 | Full rerun script | [run_all.sh](https://github.com/zyskin/ATLAS/blob/claude/feo-ml-v6/M3_RELAB_Atlas_Crosswalk_v1/m3_feo_ml_v6/run_all.sh) |
 
-Trained model files (`*.joblib`) are not committed. `deploy fit` regenerates them in about 3 minutes
-on 4 CPUs.
+**Trained models are committed** in [trained_models/](https://github.com/zyskin/ATLAS/tree/claude/feo-ml-v6/M3_RELAB_Atlas_Crosswalk_v1/m3_feo_ml_v6/trained_models)
+(see its README). Run them with `python -m m3_feo_ml_v6.predict`. `deploy fit` retrains them in about 2 minutes.
 
 ## 3. Running the models on real spectra
 

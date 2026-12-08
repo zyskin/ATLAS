@@ -1,0 +1,85 @@
+{
+ "bundle_file": "m3_feo_ml_v6_models.joblib",
+ "sha256": "5baacf828def67dcb1ef35133249069cb75a37d19981bc3cf0d4f5f97949ee9b",
+ "first_band": 3,
+ "bands_used": "M3 global bands 3-74",
+ "feo_models": {
+  "kernel_ridge_rbf": {
+   "family": "shape_raw",
+   "params": {
+    "model__alpha": 0.01,
+    "model__gamma": 0.01
+   }
+  },
+  "gp_ard": {
+   "family": "shape",
+   "params": {}
+  },
+  "extra_trees": {
+   "family": "shape_raw",
+   "params": {
+    "model__max_features": 0.7,
+    "model__min_samples_leaf": 4
+   }
+  },
+  "svr_rbf": {
+   "family": "shape_raw",
+   "params": {
+    "model__C": 100,
+    "model__epsilon": 0.05,
+    "model__gamma": "scale"
+   }
+  },
+  "hist_gbm": {
+   "family": "shape_raw",
+   "params": {
+    "model__learning_rate": 0.08,
+    "model__max_depth": 3,
+    "model__min_samples_leaf": 10
+   }
+  }
+ },
+ "is_feo_models": {
+  "svr_rbf": {
+   "family": "shape_raw",
+   "params": {
+    "model__C": 100,
+    "model__epsilon": 0.2,
+    "model__gamma": "scale"
+   }
+  },
+  "knn": {
+   "family": "shape",
+   "params": {
+    "model__n_neighbors": 7
+   }
+  }
+ },
+ "feo_bound_wt_percent": 50.0,
+ "is_feo_bound": 150.0,
+ "type_rule_thresholds": {
+  "op_max_refl": 0.16054623331236362,
+  "op_min_rms": 0.278583836170201,
+  "op_min_centre": 1.1577344218848,
+  "pl_min_centre": 1.0617631588465692,
+  "pl_min_refl": 0.23870846428715004,
+  "ol_min_centre": 1.0469395769768055,
+  "ol_min_width": 0.34372711334831313,
+  "ol_max_bar": 0.710845526262625,
+  "px_min_d1": 0.39680188597357957,
+  "px_min_bar": 0.5707731872750029,
+  "gl_min_width": 0.3184561009487124,
+  "gl_min_c2": 1.9640292151412693,
+  "so_max_rms": 0.04028743243354993,
+  "mare_max_refl": 0.23192565768327875
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scikit_learn": "1.9.1",
+  "scipy": "1.18.1",
+  "joblib": "1.6.0",
+  "platform": "Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39"
+ }
+}
